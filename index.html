@@ -1,1290 +1,165 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>المنصة التفاعلية للرزنامة والخريطة التكوينية 2026-2027 | وزارة التربية الوطنية</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Cairo & Amiri -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brand: {
-                            50: '#f0fdf4',
-                            100: '#dcfce7',
-                            500: '#15803d',
-                            600: '#166534',
-                            700: '#14532d',
-                            800: '#0f3f22',
-                            900: '#052e16',
-                        },
-                        gold: {
-                            500: '#d97706',
-                            600: '#b45309',
-                        }
-                    },
-                    fontFamily: {
-                        cairo: ['Cairo', 'sans-serif'],
-                        amiri: ['Amiri', 'serif'],
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        body {
-            font-family: 'Cairo', sans-serif;
-            background-color: #f8fafc;
-        }
-        .stamp-border {
-            border: 2px dashed #dc2626;
-        }
-        @media print {
-            .no-print { display: none !important; }
-            .print-only { display: block !important; }
-            body { background: white; color: black; }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="دليل تفاعلي موحد للوثائق 543 و541 و540 و539 لتنظيم التكوين والتربص التطبيقي للسنة 2026-2027">
+<title>الدليل التفاعلي الموحد للتكوين 2026–2027</title>
+<style>
+:root{--navy:#12304a;--blue:#176b87;--teal:#148477;--green:#24845d;--gold:#c28b2c;--red:#a74444;--ink:#203243;--muted:#617386;--bg:#f2f6f8;--line:#dce5eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Sakkal Majalla","Noto Naskh Arabic",Tahoma,Arial,sans-serif;font-size:19px;line-height:1.65}
+header{background:linear-gradient(120deg,#102b43,#176b87 65%,#148477);color:#fff;padding:28px max(20px,calc((100% - 1240px)/2));position:relative;overflow:hidden}
+header .eyebrow{opacity:.9;font-size:17px}h1{font-size:clamp(28px,4vw,44px);line-height:1.2;margin:8px 0}header p{max-width:950px;margin:8px 0;color:#e4f0f5}
+.wrap{max-width:1240px;margin:22px auto;padding:0 16px}.notice{background:#fff8e9;border:1px solid #eed8a8;border-right:5px solid var(--gold);padding:13px 16px;border-radius:12px;margin:16px 0}
+.topTabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}.topTabs button{border:2px solid #c9d7df;background:#fff;color:var(--navy);padding:16px;border-radius:14px;font:inherit;font-weight:bold;cursor:pointer;text-align:right}.topTabs button.active{background:var(--navy);color:white;border-color:var(--navy)}.topTabs small{display:block;font-weight:normal;opacity:.85}
+.letter{display:none}.letter.active{display:block}
+.selector,.section{background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px #17354b12;border-radius:15px;padding:18px;margin:14px 0}
+label{font-weight:bold;display:block;margin-bottom:7px}select,input[type=search]{width:100%;padding:12px;border:1px solid #b9cbd6;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}.metric{background:#f4f8fa;border:1px solid var(--line);padding:12px;border-radius:12px}.metric small{display:block;color:var(--muted)}.metric strong{font-size:23px;color:var(--navy)}
+.innerTabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.innerTabs button,.action{border:1px solid #c9d7df;background:#fff;color:var(--navy);padding:9px 15px;border-radius:9px;font:inherit;cursor:pointer}.innerTabs button.active{background:var(--blue);color:white}.pane{display:none}.pane.active{display:block}
+h2{font-size:26px;color:var(--navy);margin:0 0 12px}h3{font-size:22px;color:var(--blue);margin:8px 0}
+.sub{color:var(--muted);font-size:17px}.timeline{display:grid;gap:10px}.event{display:grid;grid-template-columns:190px 1fr;gap:12px;align-items:start;border:1px solid var(--line);border-radius:11px;padding:12px;background:#fcfefe}.date{font-weight:bold;color:var(--blue);background:#eaf4f7;border-radius:8px;text-align:center;padding:8px}
+.tag{display:inline-block;font-size:15px;padding:2px 9px;border-radius:20px;background:#e6f3ef;color:#126b58;margin:3px}.tag.gold{background:#fff2d8;color:#805a16}.tag.red{background:#fbeaea;color:#923b3b}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.role{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fbfdfe}.role ul,.section ul,.section ol{padding-right:24px;margin:8px 0}.role li,.section li{margin:5px 0}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:17px}th,td{border:1px solid var(--line);padding:9px;text-align:right;vertical-align:top}th{background:#eaf2f6;color:var(--navy)}
+.alert{border-right:4px solid var(--red);background:#fff3f2;padding:12px;border-radius:9px;margin:10px 0}.success{border-right:4px solid var(--teal);background:#eff9f5;padding:12px;border-radius:9px;margin:10px 0}
+.checklist label{display:flex;gap:9px;align-items:flex-start;padding:7px 0;border-bottom:1px dashed var(--line);font-weight:normal}.checklist input{margin-top:9px;accent-color:var(--teal);transform:scale(1.15)}
+.buttons{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.print{background:var(--teal);color:white;border:0;padding:10px 16px;border-radius:9px;font:inherit;cursor:pointer}
+.footer{color:var(--muted);font-size:16px;text-align:center;padding:25px}.small{font-size:16px;color:var(--muted)}
+@media(max-width:760px){.topTabs{grid-template-columns:1fr}.quick{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}.event{grid-template-columns:1fr}.date{text-align:right}table{font-size:15px;display:block;overflow-x:auto}}
+@media print{body{background:white;font-size:14px}.topTabs,.innerTabs,.buttons,.selector select{display:none!important}.letter{display:block!important}.pane{display:block!important}.section{box-shadow:none;break-inside:avoid}.event,.role{break-inside:avoid}}
+</style>
 </head>
-<body class="text-slate-800 antialiased min-h-screen flex flex-col">
-
-    <!-- Top Official Banner -->
-    <header class="bg-gradient-to-r from-emerald-900 via-emerald-800 to-green-900 text-white shadow-xl border-b-4 border-amber-500">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
-            <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-right">
-                <!-- Emblem & Header titles -->
-                <div class="flex items-center space-x-4 space-x-reverse">
-                    <div class="w-16 h-16 rounded-full bg-white/10 backdrop-blur border border-white/20 flex items-center justify-center p-2 shadow-inner">
-                        <i class="fa-solid fa-graduation-cap text-3xl text-amber-400"></i>
-                    </div>
-                    <div>
-                        <div class="text-xs sm:text-sm text-emerald-200 font-medium tracking-wide">الجمهورية الجزائرية الديمقراطية الشعبية</div>
-                        <h1 class="text-lg sm:text-2xl font-bold font-amiri text-white">وزارة التربية الوطنية</h1>
-                        <p class="text-xs sm:text-sm text-emerald-300">المديرية العامة للموارد البشرية والتكوين - مديرية التكوين</p>
-                    </div>
-                </div>
-
-                <!-- Document Stamp / Badge Info -->
-                <div class="bg-emerald-950/60 border border-emerald-600/40 rounded-xl px-4 py-2.5 backdrop-blur-sm flex items-center gap-3">
-                    <div class="text-right">
-                        <div class="flex items-center gap-2 justify-end">
-                            <span class="inline-block px-2 py-0.5 bg-blue-500/20 text-blue-300 border border-blue-400/30 rounded text-[11px] font-semibold">إرسال 442 (28-10-2026)</span>
-                            <span class="inline-block px-2 py-0.5 bg-amber-500/20 text-amber-300 border border-amber-500/30 rounded text-[11px] font-semibold">المقرر 06.06</span>
-                        </div>
-                        <div class="text-sm font-semibold text-white mt-0.5">الخريطة والرزنامة التكوينية 2026 - 2027</div>
-                    </div>
-                    <i class="fa-solid fa-stamp text-amber-400 text-2xl opacity-80"></i>
-                </div>
-            </div>
-        </div>
-
-        <!-- Navigation Tabs -->
-        <nav class="bg-emerald-950/80 border-t border-emerald-700/50 px-4 sm:px-6 lg:px-8">
-            <div class="max-w-7xl mx-auto flex flex-wrap gap-2 py-2">
-                <button onclick="switchTab('by-wilaya')" id="tab-btn-by-wilaya" class="nav-tab active-tab px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 transition bg-emerald-600 text-white shadow">
-                    <i class="fa-solid fa-map-location-dot"></i> البحث حسب الولاية
-                </button>
-                <button onclick="switchTab('by-rank')" id="tab-btn-by-rank" class="nav-tab px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 transition text-emerald-100 hover:bg-emerald-800/60">
-                    <i class="fa-solid fa-user-tie"></i> البحث حسب الرتبة
-                </button>
-                <button onclick="switchTab('institutes')" id="tab-btn-institutes" class="nav-tab px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 transition text-emerald-100 hover:bg-emerald-800/60">
-                    <i class="fa-solid fa-building-columns"></i> دليل المعاهد والمراكز (13+)
-                </button>
-                <button onclick="switchTab('schedule')" id="tab-btn-schedule" class="nav-tab px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 transition text-emerald-100 hover:bg-emerald-800/60">
-                    <i class="fa-solid fa-calendar-days"></i> الرزنامة والمواقيت الرسمية
-                </button>
-                <button onclick="switchTab('circulars')" id="tab-btn-circulars" class="nav-tab px-4 py-2 rounded-lg text-sm font-semibold flex items-center gap-2 transition text-emerald-100 hover:bg-emerald-800/60">
-                    <i class="fa-solid fa-scroll text-amber-300"></i> الإرسال الوزاري 442 (مفتش ابتدائي)
-                </button>
-            </div>
-        </nav>
-    </header>
-
-    <!-- Main Content Area -->
-    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
-
-        <!-- Announcement Top Banner for Circular 442 -->
-        <div class="mb-6 bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 text-white rounded-2xl p-4 sm:p-5 shadow-md border-r-4 border-amber-400 flex flex-col md:flex-row items-center justify-between gap-4">
-            <div class="flex items-center gap-3.5">
-                <div class="w-11 h-11 rounded-xl bg-amber-400/20 text-amber-300 flex items-center justify-center text-xl shrink-0">
-                    <i class="fa-solid fa-bullhorn"></i>
-                </div>
-                <div>
-                    <div class="flex items-center gap-2 mb-0.5">
-                        <span class="px-2 py-0.5 bg-amber-400 text-slate-950 font-bold text-[10px] rounded">جديد رسمي</span>
-                        <span class="text-xs text-blue-200">الإرسال الوزاري رقم 442 بتاريخ 28 أكتوبر 2026</span>
-                    </div>
-                    <p class="text-sm font-bold text-slate-100">
-                        تنظيم التكوين المتخصص لرتبة <span class="text-amber-300 underline underline-offset-4">مفتش التعليم الابتدائي</span> (المواد وإدارة المدارس) وطنياً بمعهد «ابن رشد» بولاية تيارت
-                    </p>
-                </div>
-            </div>
-            <button onclick="switchTab('circulars')" class="whitespace-nowrap px-4 py-2 bg-white/10 hover:bg-white/20 text-white border border-white/20 rounded-xl text-xs font-semibold transition flex items-center gap-1.5 shrink-0">
-                <i class="fa-solid fa-file-lines text-amber-300"></i> قراءة نص الإرسال الوزاري
-            </button>
-        </div>
-
-        <!-- TAB 1: SEARCH BY WILAYA (Default) -->
-        <section id="tab-by-wilaya" class="tab-pane space-y-6">
-            <!-- Search & Filter Card -->
-            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
-                <div class="max-w-3xl mx-auto text-center mb-6">
-                    <h2 class="text-2xl font-bold text-slate-800 mb-2">استعلام التكوين الخاص بالولايات</h2>
-                    <p class="text-sm text-slate-500">اختر الولاية أو اكتب اسمها لمعرفة المعهد الوطني المحتضن لتكوينها ومراكز الإجراء الخاصة بكل رتبة</p>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
-                    <div class="md:col-span-8 relative">
-                        <label for="wilaya-select" class="block text-xs font-semibold text-slate-600 mb-1">اختر الولاية:</label>
-                        <div class="relative">
-                            <select id="wilaya-select" onchange="renderWilayaResults()" class="w-full appearance-none bg-slate-50 border border-slate-300 text-slate-900 text-base rounded-xl focus:ring-2 focus:ring-emerald-600 focus:border-emerald-600 block p-3.5 pr-11 font-medium shadow-sm transition">
-                                <option value="" disabled selected>-- اختر ولايتك من القائمة --</option>
-                            </select>
-                            <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-emerald-600">
-                                <i class="fa-solid fa-location-dot"></i>
-                            </div>
-                            <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center px-4 text-slate-400">
-                                <i class="fa-solid fa-chevron-down text-xs"></i>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="md:col-span-4 flex items-end gap-2 pt-5">
-                        <button onclick="resetWilayaSearch()" class="w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold py-3.5 px-4 rounded-xl text-sm transition flex items-center justify-center gap-2 border border-slate-300">
-                            <i class="fa-solid fa-rotate-left"></i> إعادة تعيين
-                        </button>
-                        <button onclick="window.print()" class="no-print bg-emerald-700 hover:bg-emerald-800 text-white font-semibold py-3.5 px-4 rounded-xl text-sm transition flex items-center justify-center gap-2 shadow-sm">
-                            <i class="fa-solid fa-print"></i> طباعة
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Quick Wilaya Chips -->
-                <div class="mt-4 pt-4 border-t border-slate-100 flex flex-wrap items-center gap-1.5 text-xs text-slate-600">
-                    <span class="font-bold text-slate-700 ml-1"><i class="fa-solid fa-fire text-amber-500"></i> اقتراحات سريعة:</span>
-                    <button onclick="selectQuickWilaya('الجزائر (شرق/وسط/غرب)')" class="px-2.5 py-1 bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 rounded-lg transition border border-slate-200">الجزائر (شرق/وسط/غرب)</button>
-                    <button onclick="selectQuickWilaya('سطيف')" class="px-2.5 py-1 bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 rounded-lg transition border border-slate-200">سطيف</button>
-                    <button onclick="selectQuickWilaya('وهران')" class="px-2.5 py-1 bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 rounded-lg transition border border-slate-200">وهران</button>
-                    <button onclick="selectQuickWilaya('قسنطينة')" class="px-2.5 py-1 bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 rounded-lg transition border border-slate-200">قسنطينة</button>
-                    <button onclick="selectQuickWilaya('البليدة')" class="px-2.5 py-1 bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 rounded-lg transition border border-slate-200">البليدة</button>
-                    <button onclick="selectQuickWilaya('ورقلة')" class="px-2.5 py-1 bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 rounded-lg transition border border-slate-200">ورقلة</button>
-                    <button onclick="selectQuickWilaya('بسكرة')" class="px-2.5 py-1 bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 rounded-lg transition border border-slate-200">بسكرة (مركز إجراء)</button>
-                    <button onclick="selectQuickWilaya('البيض')" class="px-2.5 py-1 bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 rounded-lg transition border border-slate-200">البيض (مركز إجراء)</button>
-                </div>
-            </div>
-
-            <!-- Empty State / Placeholder -->
-            <div id="wilaya-placeholder" class="bg-white rounded-2xl p-12 text-center border-2 border-dashed border-slate-300">
-                <div class="w-20 h-20 mx-auto rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center text-3xl mb-4">
-                    <i class="fa-solid fa-map"></i>
-                </div>
-                <h3 class="text-lg font-bold text-slate-800">الرجاء اختيار الولاية من القائمة أعلاه</h3>
-                <p class="text-sm text-slate-500 max-w-md mx-auto mt-1">ستظهر هنا تفاصيل المعهد المحتضن للتكوين والرتب المعنية، بالإضافة إلى تنبيهات مراكز الإجراء الاستثنائية إن وجدت.</p>
-            </div>
-
-            <!-- Results Container -->
-            <div id="wilaya-results" class="hidden space-y-6">
-                <!-- Summary Header -->
-                <div class="bg-gradient-to-r from-emerald-800 to-teal-900 text-white rounded-2xl p-6 shadow-md flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
-                    <div>
-                        <div class="text-xs text-emerald-200 mb-1 flex items-center gap-1.5">
-                            <i class="fa-solid fa-circle-check text-emerald-400"></i> بيانات التوزيع الرسمية لسنة 2026-2027
-                        </div>
-                        <h3 class="text-2xl font-bold flex items-center gap-2">
-                            <span>ولاية:</span>
-                            <span id="selected-wilaya-name" class="text-amber-300 underline underline-offset-8"></span>
-                        </h3>
-                    </div>
-                    <div id="special-center-badge" class="hidden bg-amber-500/20 border border-amber-400/40 px-4 py-2 rounded-xl text-amber-200 text-xs">
-                        <i class="fa-solid fa-triangle-exclamation text-amber-300 ml-1"></i> تتضمن مركز إجراء محلي استثنائي
-                    </div>
-                </div>
-
-                <!-- Grouping by Institutes or Specific Roles -->
-                <div id="wilaya-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    <!-- Dynamic Cards will be rendered here -->
-                </div>
-
-                <!-- Special Warning Box if applicable -->
-                <div id="wilaya-note-box" class="hidden bg-amber-50 border-r-4 border-amber-500 p-4 rounded-xl text-amber-900 text-sm">
-                    <div class="flex items-start gap-3">
-                        <i class="fa-solid fa-circle-info text-amber-600 text-lg mt-0.5"></i>
-                        <div id="wilaya-note-content"></div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- TAB 2: SEARCH BY RANK -->
-        <section id="tab-by-rank" class="tab-pane hidden space-y-6">
-            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
-                <div class="max-w-2xl mx-auto text-center mb-6">
-                    <h2 class="text-2xl font-bold text-slate-800 mb-2">استعلام التكوين حسب الرتبة</h2>
-                    <p class="text-sm text-slate-500">اختر الرتبة لعرض المعاهد والمراكز المخولة بتكوينها والولايات التابعة لكل منها</p>
-                </div>
-
-                <div class="max-w-xl mx-auto">
-                    <label for="rank-select" class="block text-xs font-semibold text-slate-600 mb-1">اختر الرتبة الإدارية أو التربوية:</label>
-                    <select id="rank-select" onchange="renderRankResults()" class="w-full bg-slate-50 border border-slate-300 text-slate-900 text-base rounded-xl focus:ring-2 focus:ring-emerald-600 focus:border-emerald-600 p-3.5 pr-4 font-medium shadow-sm">
-                        <option value="" disabled selected>-- اختر الرتبة --</option>
-                        <option value="مفتش التعليم الابتدائي">مفتش التعليم الابتدائي (وطني بمعهد ابن رشد - تيارت طبقاً للإرسال 442)</option>
-                        <option value="مدير ثانوية">مدير ثانوية (تكوين متخصص للترقية)</option>
-                        <option value="مدير متوسطة">مدير متوسطة (تكوين متخصص للترقية)</option>
-                        <option value="مدير مدرسة ابتدائية">مدير مدرسة ابتدائية (تكوين متخصص للترقية)</option>
-                        <option value="مشرف عام للتربية">مشرف عام للتربية (تكوين قبل الترقية)</option>
-                        <option value="مشرف رئيسي للتربية">مشرف رئيسي للتربية (تكوين قبل الترقية)</option>
-                        <option value="مشرف التربية">مشرف التربية (تكوين قبل الترقية)</option>
-                        <option value="نائب مقتصد مسير">نائب مقتصد مسير (تكوين قبل الترقية)</option>
-                        <option value="نائب مقتصد">نائب مقتصد (تكوين قبل الترقية)</option>
-                        <option value="ملحق رئيسي بالمخابر">ملحق رئيسي بالمخابر (تكوين قبل الترقية)</option>
-                        <option value="مفتش التعليم المتوسط والثانوي">مفتش التعليم المتوسط والثانوي (معهد الحراش الوطني)</option>
-                    </select>
-                </div>
-            </div>
-
-            <!-- Rank Results Container -->
-            <div id="rank-results-container" class="space-y-4">
-                <div id="rank-placeholder" class="bg-white rounded-2xl p-12 text-center border-2 border-dashed border-slate-300">
-                    <i class="fa-solid fa-id-card-clip text-slate-300 text-5xl mb-3"></i>
-                    <p class="text-slate-500 font-medium">يرجى تحديد رتبة من القائمة لعرض خريطة توزيع المعاهد الخاصة بها.</p>
-                </div>
-                <div id="rank-cards" class="hidden grid grid-cols-1 md:grid-cols-2 gap-4"></div>
-            </div>
-        </section>
-
-        <!-- TAB 3: INSTITUTES & CENTERS DIRECTORY -->
-        <section id="tab-institutes" class="tab-pane hidden space-y-6">
-            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 bg-white p-6 rounded-2xl border border-slate-200">
-                <div>
-                    <h2 class="text-xl font-bold text-slate-800">المعاهد الوطنية ومراكز الإجراء المعتمدة</h2>
-                    <p class="text-sm text-slate-500">دليل كافة المعاهد الوطنية لتكوين موظفي التربية والمؤسسات التربوية الاستثنائية</p>
-                </div>
-                <div class="relative w-full md:w-72">
-                    <input type="text" id="institute-filter" oninput="filterInstitutes()" placeholder="بحث باسم المعهد أو الولاية..." class="w-full pl-3 pr-9 py-2 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-emerald-600 focus:outline-none">
-                    <i class="fa-solid fa-search absolute right-3 top-3 text-slate-400 text-sm"></i>
-                </div>
-            </div>
-
-            <!-- Institutes List Grid -->
-            <div id="institutes-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Injected via JavaScript -->
-            </div>
-
-            <!-- Special Exception Note Page 8 -->
-            <div class="bg-amber-50 rounded-2xl p-6 border border-amber-200">
-                <div class="flex items-start gap-4">
-                    <div class="p-3 bg-amber-200/60 rounded-xl text-amber-800 text-xl">
-                        <i class="fa-solid fa-triangle-exclamation"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-base font-bold text-amber-900 mb-1">ملاحظة تنظيمية هامة (الخريطة التكوينية رقم 4):</h4>
-                        <p class="text-sm text-amber-800 leading-relaxed">
-                            تمت الاستعانة استثناءً بمؤسسات التربية والتعليم العمومية (ثانويات ومتوسطات مؤهلة كمراكز إجراء) بسبب الأشغال التي مست الإقامة على مستوى المعاهد الوطنية للتكوين المعنية وطاقة استيعابها، وذلك لولايات: <strong>البيض</strong>، <strong>النعامة</strong>، <strong>بسكرة</strong>، <strong>أولاد جلال</strong>، و<strong>تبسة</strong>، تحت إشراف ومتابعة المعاهد المحددة بالوثيقة.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- TAB 4: OFFICIAL SCHEDULE & DATES -->
-        <section id="tab-schedule" class="tab-pane hidden space-y-6">
-            <!-- Schedule Header -->
-            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
-                <div>
-                    <span class="inline-block px-3 py-1 bg-emerald-100 text-emerald-800 rounded-full text-xs font-bold mb-2">الرزنامة المعتمدة</span>
-                    <h2 class="text-2xl font-bold text-slate-800">مواقيت ودورات التكوين للسنة 2026/2027</h2>
-                    <p class="text-sm text-slate-500">تفاصيل الفترات النظرية، التربصات التطبيقية، وفترات الامتحانات ومناقشة المذكرات</p>
-                </div>
-                <div class="flex gap-2">
-                    <button onclick="window.print()" class="no-print bg-slate-800 hover:bg-slate-900 text-white text-xs font-semibold px-4 py-2.5 rounded-xl transition flex items-center gap-2">
-                        <i class="fa-solid fa-file-pdf"></i> طباعة الرزنامة
-                    </button>
-                </div>
-            </div>
-
-            <!-- Schedule Category 1: National Institutes (Page 1) -->
-            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-                <div class="bg-emerald-900 text-white px-6 py-4 flex items-center justify-between">
-                    <h3 class="font-bold text-base flex items-center gap-2">
-                        <i class="fa-solid fa-calendar-check text-amber-400"></i>
-                        رزنامة المعاهد الوطنية لتكوين موظفي قطاع التربية وبالمؤسسات العمومية
-                    </h3>
-                    <span class="text-xs bg-emerald-800 px-3 py-1 rounded-full border border-emerald-700">الصفحة 1 من الوثيقة</span>
-                </div>
-
-                <div class="overflow-x-auto">
-                    <table class="w-full text-right text-xs md:text-sm">
-                        <thead class="bg-slate-100 text-slate-700 font-bold border-b border-slate-200">
-                            <tr>
-                                <th class="p-3.5">الرتبة المعنية</th>
-                                <th class="p-3.5">نمط التكوين والساعات</th>
-                                <th class="p-3.5">التكوين النظري</th>
-                                <th class="p-3.5">التربص التطبيقي</th>
-                                <th class="p-3.5">امتحانات نهاية التكوين والمناقشة</th>
-                            </tr>
-                        </thead>
-                        <tbody class="divide-y divide-slate-100">
-                            <!-- مدیر مدرسة ابتدائية -->
-                            <tr class="hover:bg-slate-50/80">
-                                <td class="p-3.5 font-bold text-emerald-900">مدير مدرسة ابتدائية</td>
-                                <td class="p-3.5 text-slate-600">تكوين متخصص للترقية</td>
-                                <td class="p-3.5">
-                                    <span class="inline-block bg-blue-50 text-blue-700 px-2 py-0.5 rounded font-mono font-medium">08-11-2026 إلى 19-11-2026</span>
-                                    <div class="text-[11px] text-slate-400 mt-0.5">(2 أسبوعين)</div>
-                                </td>
-                                <td class="p-3.5">
-                                    <span class="inline-block bg-teal-50 text-teal-700 px-2 py-0.5 rounded font-mono font-medium">22-11-2026 إلى 03-12-2026</span>
-                                    <div class="text-[11px] text-slate-400 mt-0.5">(2 أسبوعين)</div>
-                                </td>
-                                <td rowspan="4" class="p-3.5 bg-amber-50/40 align-middle text-amber-900 border-r border-slate-200">
-                                    <div class="font-bold text-xs">من 02-05-2027 إلى 06-05-2027</div>
-                                    <div class="text-[11px] text-slate-500 mt-1">تكوين نظري: 420 ساعة<br>تربص تطبيقي: شهران (02)</div>
-                                </td>
-                            </tr>
-                            <!-- مدير متوسطة -->
-                            <tr class="hover:bg-slate-50/80">
-                                <td class="p-3.5 font-bold text-emerald-900">مدير متوسطة</td>
-                                <td class="p-3.5 text-slate-600">تكوين متخصص للترقية</td>
-                                <td class="p-3.5">
-                                    <span class="inline-block bg-blue-50 text-blue-700 px-2 py-0.5 rounded font-mono font-medium">06-12-2026 إلى 24-12-2026</span>
-                                    <div class="text-[11px] text-slate-400 mt-0.5">(3 أسابيع)</div>
-                                </td>
-                                <td class="p-3.5">
-                                    <span class="inline-block bg-teal-50 text-teal-700 px-2 py-0.5 rounded font-mono font-medium">27-12-2026 إلى 31-12-2026</span>
-                                    <div class="text-[11px] text-slate-400 mt-0.5">(أسبوع 1)</div>
-                                </td>
-                            </tr>
-                            <!-- مدير ثانوية -->
-                            <tr class="hover:bg-slate-50/80">
-                                <td class="p-3.5 font-bold text-emerald-900">مدير ثانوية</td>
-                                <td class="p-3.5 text-slate-600">تكوين متخصص للترقية</td>
-                                <td class="p-3.5">
-                                    <span class="inline-block bg-blue-50 text-blue-700 px-2 py-0.5 rounded font-mono font-medium">03-01-2027 إلى 14-01-2027</span>
-                                    <div class="text-[11px] text-slate-400 mt-0.5">(2 أسبوعين)</div>
-                                </td>
-                                <td class="p-3.5">
-                                    <span class="inline-block bg-teal-50 text-teal-700 px-2 py-0.5 rounded font-mono font-medium">17-01-2027 إلى 21-01-2027</span>
-                                    <div class="text-[11px] text-slate-400 mt-0.5">(أسبوع 1)</div>
-                                </td>
-                            </tr>
-                            <!-- مفتش التعليم الابتدائي -->
-                            <tr class="hover:bg-slate-50/80 bg-blue-50/20">
-                                <td class="p-3.5 font-bold text-emerald-900">
-                                    مفتش التعليم الابتدائي
-                                    <span class="block text-[11px] font-normal text-slate-500">(تخصص المواد وإدارة المدارس الابتدائية)</span>
-                                    <span class="inline-block mt-1 px-2 py-0.5 bg-blue-100 text-blue-800 text-[10px] rounded font-semibold">معهد ابن رشد - تيارت (وطني)</span>
-                                </td>
-                                <td class="p-3.5 text-slate-600">تكوين متخصص للترقية</td>
-                                <td class="p-3.5">
-                                    <div class="space-y-1">
-                                        <div><span class="bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded font-mono text-[11px]">24-01-2027 إلى 04-02-2027</span> (2 أسبوع)</div>
-                                        <div><span class="bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded font-mono text-[11px]">21-03-2027 إلى 08-04-2027</span> (3 أسابيع)</div>
-                                        <div><span class="bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded font-mono text-[11px]">18-04-2027 إلى 29-04-2027</span> (2 أسبوع)</div>
-                                    </div>
-                                </td>
-                                <td class="p-3.5">
-                                    <div class="space-y-1">
-                                        <div><span class="bg-teal-50 text-teal-700 px-1.5 py-0.5 rounded font-mono text-[11px]">14-02-2027 إلى 04-03-2027</span> (3 أسابيع)</div>
-                                        <div><span class="bg-teal-50 text-teal-700 px-1.5 py-0.5 rounded font-mono text-[11px]">11-04-2027 إلى 15-04-2027</span> (أسبوع 1)</div>
-                                    </div>
-                                </td>
-                                <td rowspan="4" class="p-3.5 bg-amber-50/40 align-middle text-amber-900 border-r border-slate-200">
-                                    <div class="font-bold text-xs">من 02-05-2027 إلى 06-05-2027</div>
-                                    <div class="text-[11px] text-slate-500 mt-1">تكوين نظري: 420 ساعة<br>تربص تطبيقي: شهران (02)</div>
-                                </td>
-                            </tr>
-
-                            <!-- مشرف رئيسي + مشرف عام + نائب مقتصد مسير -->
-                            <tr class="hover:bg-slate-50/80 bg-slate-50/40">
-                                <td class="p-3.5 font-bold text-emerald-900">
-                                    • مشرف رئيسي للتربية<br>
-                                    • مشرف عام للتربية<br>
-                                    • نائب مقتصد مسير
-                                </td>
-                                <td class="p-3.5 text-slate-600">
-                                    التكوين قبل الترقية
-                                    <div class="text-[11px] text-slate-500 mt-1">تكوين نظري: 400 ساعة<br>تربص تطبيقي: شهر واحد (01)</div>
-                                </td>
-                                <td class="p-3.5">
-                                    <div class="space-y-1 text-xs">
-                                        <div><span class="font-mono bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded">08-11-2026 إلى 19-11-2026</span> (2 أسبوع)</div>
-                                        <div><span class="font-mono bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded">06-12-2026 إلى 24-12-2026</span> (3 أسابيع)</div>
-                                        <div><span class="font-mono bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded">03-01-2027 إلى 14-01-2027</span> (2 أسبوع)</div>
-                                        <div><span class="font-mono bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded">24-01-2027 إلى 04-02-2027</span> (2 أسبوع)</div>
-                                        <div><span class="font-mono bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded">21-03-2027 إلى 08-04-2027</span> (3 أسابيع)</div>
-                                        <div><span class="font-mono bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded">18-04-2027 إلى 22-04-2027</span> (1 أسبوع)</div>
-                                    </div>
-                                </td>
-                                <td class="p-3.5">
-                                    <div class="space-y-1 text-xs">
-                                        <div><span class="font-mono bg-teal-50 text-teal-700 px-1.5 py-0.5 rounded">29-11-2026 إلى 03-12-2026</span> (1 أسبوع)</div>
-                                        <div><span class="font-mono bg-teal-50 text-teal-700 px-1.5 py-0.5 rounded">17-01-2027 إلى 21-01-2027</span> (1 أسبوع)</div>
-                                        <div><span class="font-mono bg-teal-50 text-teal-700 px-1.5 py-0.5 rounded">14-02-2027 إلى 18-02-2027</span> (1 أسبوع)</div>
-                                        <div><span class="font-mono bg-teal-50 text-teal-700 px-1.5 py-0.5 rounded">11-04-2027 إلى 15-04-2027</span> (1 أسبوع)</div>
-                                    </div>
-                                </td>
-                                <td class="p-3.5 bg-amber-50/40 text-amber-900 border-r border-slate-200">
-                                    <span class="font-bold text-xs">من 25-04-2027 إلى 29-04-2027</span>
-                                    <div class="text-[11px] text-slate-500 mt-1">مناقشة المذكرة وامتحانات نهاية التكوين</div>
-                                </td>
-                            </tr>
-
-                            <!-- مشرف التربية + ملحق رئيسي بالمخابر + نائب مقتصد -->
-                            <tr class="hover:bg-slate-50/80">
-                                <td class="p-3.5 font-bold text-emerald-900">
-                                    • مشرف التربية<br>
-                                    • ملحق رئيسي بالمخابر<br>
-                                    • نائب مقتصد
-                                </td>
-                                <td class="p-3.5 text-slate-600">
-                                    التكوين قبل الترقية
-                                    <div class="text-[11px] text-slate-500 mt-1">تكوين نظري: 336 ساعة<br>تربص تطبيقي: شهر واحد (01)</div>
-                                </td>
-                                <td class="p-3.5">
-                                    <div class="space-y-1 text-xs">
-                                        <div><span class="font-mono bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded">08-11-2026 إلى 19-11-2026</span> (2 أسبوع)</div>
-                                        <div><span class="font-mono bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded">06-12-2026 إلى 17-12-2026</span> (2 أسبوع)</div>
-                                        <div><span class="font-mono bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded">03-01-2027 إلى 14-01-2027</span> (2 أسبوع)</div>
-                                        <div><span class="font-mono bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded">24-01-2027 إلى 04-02-2027</span> (2 أسبوع)</div>
-                                        <div><span class="font-mono bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded">21-03-2027 إلى 01-04-2027</span> (2 أسبوع)</div>
-                                        <div><span class="font-mono bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded">18-04-2027 إلى 22-04-2027</span> (1 أسبوع)</div>
-                                    </div>
-                                </td>
-                                <td class="p-3.5">
-                                    <div class="space-y-1 text-xs">
-                                        <div><span class="font-mono bg-teal-50 text-teal-700 px-1.5 py-0.5 rounded">22-11-2026 إلى 26-11-2026</span> (1 أسبوع)</div>
-                                        <div><span class="font-mono bg-teal-50 text-teal-700 px-1.5 py-0.5 rounded">20-12-2026 إلى 24-12-2026</span> (1 أسبوع)</div>
-                                        <div><span class="font-mono bg-teal-50 text-teal-700 px-1.5 py-0.5 rounded">17-01-2027 إلى 21-01-2027</span> (1 أسبوع)</div>
-                                        <div><span class="font-mono bg-teal-50 text-teal-700 px-1.5 py-0.5 rounded">28-02-2027 إلى 04-03-2027</span> (1 أسبوع)</div>
-                                    </div>
-                                </td>
-                                <td class="p-3.5 bg-amber-50/40 text-amber-900 border-r border-slate-200">
-                                    <span class="font-bold text-xs">من 25-04-2027 إلى 29-04-2027</span>
-                                    <div class="text-[11px] text-slate-500 mt-1">امتحانات نهاية التكوين</div>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-
-            <!-- Schedule Category 2: El-Harrach Institute (Page 2) -->
-            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-                <div class="bg-teal-950 text-white px-6 py-4 flex items-center justify-between">
-                    <h3 class="font-bold text-base flex items-center gap-2">
-                        <i class="fa-solid fa-graduation-cap text-amber-400"></i>
-                        رزنامة المعهد الوطني لتكوين مستخدمي التربية وتحسين مستواهم - الحراش (الجزائر)
-                    </h3>
-                    <span class="text-xs bg-teal-900 px-3 py-1 rounded-full border border-teal-800">الصفحة 2 من الوثيقة</span>
-                </div>
-
-                <div class="overflow-x-auto">
-                    <table class="w-full text-right text-xs md:text-sm">
-                        <thead class="bg-slate-100 text-slate-700 font-bold border-b border-slate-200">
-                            <tr>
-                                <th class="p-3.5">سلك التفتيش والرتبة</th>
-        <!-- TAB 5: CIRCULAR 442 OFFICIAL DOCUMENT VIEWER -->
-        <section id="tab-circulars" class="tab-pane hidden space-y-6">
-            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-                <!-- Header inside card -->
-                <div class="bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white p-6 border-b-4 border-amber-500">
-                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
-                        <div>
-                            <span class="px-2.5 py-1 bg-amber-500/20 text-amber-300 border border-amber-500/40 rounded-lg text-xs font-semibold">إرسال وزاري رقم 442</span>
-                            <h2 class="text-xl md:text-2xl font-bold font-amiri mt-1 text-white">تنظيم التكوين المتخصص قصد الترقية إلى رتبة مفتش التعليم الابتدائي</h2>
-                            <p class="text-xs text-blue-200 mt-0.5">الصادر بتاريخ 28 أكتوبر 2026 - وزارة التربية الوطنية</p>
-                        </div>
-                        <div class="flex gap-2">
-                            <button onclick="window.print()" class="no-print bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold px-4 py-2 rounded-xl transition flex items-center gap-1.5 shadow">
-                                <i class="fa-solid fa-print"></i> طباعة الوثيقة
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Document Body Mockup -->
-                <div class="p-6 md:p-10 max-w-4xl mx-auto space-y-6">
-                    <!-- Republic Header -->
-                    <div class="text-center space-y-1 border-b border-slate-200 pb-6">
-                        <div class="text-sm font-semibold text-slate-600">الجمهورية الجزائرية الديمقراطية الشعبية</div>
-                        <div class="text-lg font-bold font-amiri text-slate-900">وزارة التربية الوطنية</div>
-                        <div class="text-xs text-slate-500">المديرية العامة للموارد البشرية والتكوين - مديرية التكوين</div>
-                        <div class="text-xs font-mono font-bold text-slate-700 mt-2">الرقم: 442 / و. ت. و / م. ع. م . ب. ت / م. ت &nbsp;&nbsp;|&nbsp;&nbsp; التاريخ: 28 أكتوبر 2026</div>
-                    </div>
-
-                    <!-- Addressed to -->
-                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 text-sm space-y-1">
-                        <div class="font-bold text-slate-800">إلى السيدات والسادة:</div>
-                        <ul class="list-disc list-inside text-slate-700 pr-2 space-y-0.5 text-xs md:text-sm">
-                            <li><strong class="text-emerald-800">مديرو التربية بالولايات</strong></li>
-                            <li><strong class="text-emerald-800">مدير المعهد الوطني لتكوين موظفي قطاع التربية الوطنية "ابن رشد" بولاية تيارت</strong></li>
-                        </ul>
-                        <div class="pt-2 text-xs border-t border-slate-200 text-slate-600">
-                            <strong>الموضوع:</strong> في تنظيم التكوين المتخصص قصد الترقية إلى رتبة مفتش التعليم الابتدائي.<br>
-                            <strong>المرجع:</strong> المنشور رقم 436 المؤرخ في 27 أكتوبر 2026.
-                        </div>
-                    </div>
-
-                    <!-- Dispatch Content -->
-                    <div class="text-sm leading-relaxed text-slate-800 space-y-4">
-                        <p class="indent-4">
-                            عطفاً على إرسالي المذكور في المرجع أعلاه، وفي إطار تنظيم السنة التكوينية 2026-2027 وطبقاً للرزنامة التكوينية الوطنية ومخرجات الملتقى الوطني المنظم يومي 24 و25 أكتوبر 2026:
-                        </p>
-
-                        <!-- Key Highlight Card -->
-                        <div class="bg-blue-50 border-2 border-blue-200 rounded-2xl p-5 text-blue-950">
-                            <div class="flex items-start gap-3">
-                                <i class="fa-solid fa-circle-check text-blue-600 text-xl mt-0.5"></i>
-                                <div>
-                                    <h4 class="font-bold text-base mb-1 text-blue-900">القرار الوزاري التنظيمي المركزي:</h4>
-                                    <p class="text-sm leading-normal">
-                                        «يشرفني أن أنهي إلى علمكم أن <strong>التكوين المتخصص للترقية إلى رتبة مفتش التعليم الابتدائي</strong>، تخصص المواد:
-                                        (<strong>اللغة العربية</strong>، <strong>اللغة الأمازيغية</strong>، <strong>اللغة الفرنسية</strong>) وتخصص <strong>إدارة المدارس الابتدائية</strong>،
-                                        <span class="bg-amber-300 text-slate-900 px-2 py-0.5 rounded font-bold">سينظم على المستوى الوطني</span>
-                                        بالمعهد الوطني لتكوين موظفي قطاع التربية الوطنية <strong>ابن رشد بولاية تيارت</strong>».
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Instructions -->
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
-                            <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-4">
-                                <h5 class="font-bold text-emerald-900 text-xs mb-2 flex items-center gap-1.5">
-                                    <i class="fa-solid fa-users-gear text-emerald-600"></i> واجبات مديري التربية:
-                                </h5>
-                                <p class="text-xs text-emerald-950 leading-relaxed">
-                                    اتخاذ الإجراءات اللازمة لاستدعاء الموظفين المعنيين بالتكوين، وفق القوائم الاسمية النهائية المعتمدة، وإعلامهم بمكان إجراء التكوين بمعهد تيارت وتاريخ الالتحاق طبقاً للرزنامة التكوينية المحددة.
-                                </p>
-                            </div>
-
-                            <div class="bg-amber-50 border border-amber-200 rounded-xl p-4">
-                                <h5 class="font-bold text-amber-900 text-xs mb-2 flex items-center gap-1.5">
-                                    <i class="fa-solid fa-building-user text-amber-600"></i> واجبات مدير معهد ابن رشد (تيارت):
-                                </h5>
-                                <p class="text-xs text-amber-950 leading-relaxed">
-                                    اتخاذ الترتيبات التنظيمية والبيداغوجية اللازمة لاستقبال المعنيين وضمان السير الحسن للدورة التكوينية، بالتنسيق الكامل مع مديريات التربية المعنية.
-                                </p>
-                            </div>
-                        </div>
-
-                        <!-- Stamp & Sign Area -->
-                        <div class="pt-8 flex justify-between items-center text-xs">
-                            <div class="text-slate-500">
-                                <div>الختم الرسمي للمديرية:</div>
-                                <div class="mt-2 inline-flex items-center gap-2 px-3 py-1 bg-red-50 text-red-700 border border-red-200 rounded-lg font-bold">
-                                    <i class="fa-solid fa-stamp"></i> تأشيرة 06.07
-                                </div>
-                            </div>
-                            <div class="text-left font-semibold text-slate-800">
-                                <div>عن وزير التربية الوطنية وبتفويض منه</div>
-                                <div class="font-bold text-emerald-800 mt-1">نائب مدير التكوين المتخصص</div>
-                                <div class="text-slate-900 font-bold mt-1">عبد الرحمان مقران</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-slate-900 text-slate-400 border-t border-slate-800 text-sm mt-12 py-8">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-right">
-            <div>
-                <p class="text-white font-semibold">المنصة التفاعلية لرزنامة وخريطة التكوين 2026 - 2027</p>
-                <p class="text-xs text-slate-500 mt-1">مستخرجة طبقاً للمنشور الوزاري والخريطة الرسمية الصادرة عن وزارة التربية الوطنية</p>
-            </div>
-            <div class="flex items-center gap-4 text-xs">
-                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-950 text-emerald-400 border border-emerald-800">
-                    <i class="fa-solid fa-check-circle"></i> وثيقة رسمية مؤشرة 06.06
-                </span>
-                <span>مديرية التكوين</span>
-            </div>
-        </div>
-    </footer>
-
-    <!-- JAVASCRIPT LOGIC & COMPLETE DATASET -->
-    <script>
-        // --- COMPLETE DATASET EXTRACTED FROM OFFICIAL PAGES 1 TO 8 ---
-        const ALL_WILAYAS = [
-            "أدرار", "الشلف", "الأغواط", "أم البواقي", "باتنة", "بجاية", "بسكرة", "بشار",
-            "البليدة", "البويرة", "تمنراست", "تبسة", "تلمسان", "تيارت", "تيزي وزو",
-            "الجزائر (شرق/وسط/غرب)", "الجلفة", "جيجل", "سطيف", "سعيدة", "سكيكدة",
-            "سيدي بلعباس", "عنابة", "قالمة", "قسنطينة", "المدية", "مستغانم", "المسيلة",
-            "معسكر", "ورقلة", "وهران", "البيض", "إليزي", "برج بوعريريج", "بومرداس",
-            "الطارف", "تندوف", "تيسمسيلت", "الوادي", "خنشلة", "سوق أهراس", "تيبازة",
-            "ميلة", "عين الدفلى", "النعامة", "عين تيموشنت", "غرداية", "غليزان",
-            "تيميمون", "برج باجي مختار", "أولاد جلال", "بني عباس", "إن صالح", "إن قزام",
-            "توقرت", "جانت", "المغير", "المنيعة"
-        ];
-
-        // 13 National Institutes
-        const INSTITUTES_DATA = [
-            {
-                id: "laghouat",
-                name: "معهد الشيخ زاهية حسين",
-                wilaya: "الأغواط",
-                description: "يحتضن التكوين الإداري والمالي لولايات الوسط والجنوب الجزائري.",
-                roles: [
-                    { title: "مدير مدرسة ابتدائية", wilayas: ["الأغواط", "الجلفة"] },
-                    { title: "مدير متوسطة", wilayas: ["الأغواط", "الجلفة"] },
-                    { title: "مشرف عام للتربية", wilayas: ["الأغواط", "الجلفة"] },
-                    { title: "مشرف رئيسي للتربية", wilayas: ["الأغواط", "الجلفة"] },
-                    { title: "نائب مقتصد مسير", wilayas: ["الجلفة", "المدية", "ورقلة", "غرداية", "إن صالح", "الأغواط"] },
-                    { title: "نائب مقتصد", wilayas: ["الجلفة", "المدية", "أولاد جلال"] }
-                ]
-            },
-            {
-                id: "bechar",
-                name: "معهد مقداد بومدين",
-                wilaya: "بشار",
-                description: "المعهد الإقليمي لتكوين موظفي التربية بالجنوب الغربي.",
-                roles: [
-                    { title: "مدير مدرسة ابتدائية", wilayas: ["أدرار", "بشار", "تندوف", "تيميمون", "برج باجي مختار", "بني عباس"] },
-                    { title: "مدير متوسطة", wilayas: ["أدرار", "بشار", "تيميمون", "تندوف"] },
-                    { title: "مشرف عام للتربية", wilayas: ["أدرار", "بشار", "تيميمون", "برج باجي مختار"] },
-                    { title: "مشرف رئيسي للتربية", wilayas: ["أدرار", "بشار"] }
-                ]
-            },
-            {
-                id: "blida",
-                name: "معهد الورود والبنفسج",
-                wilaya: "البليدة",
-                description: "أحد أكبر مراكز التكوين الوطنية لمديري الثانويات والتربية.",
-                roles: [
-                    { title: "مدير ثانوية", wilayas: ["أدرار", "البليدة", "تمنراست", "تيزي وزو", "المدية", "ورقلة", "إليزي", "تندوف", "تيبازة", "برج باجي مختار", "إن صالح", "توقرت"] },
-                    { title: "مدير متوسطة", wilayas: ["البليدة", "البويرة", "تيزي وزو", "المدية", "تيبازة"] },
-                    { title: "مدير مدرسة ابتدائية", wilayas: ["البليدة", "البويرة", "تيزي وزو", "المدية", "تيبازة"] },
-                    { title: "مشرف التربية", wilayas: ["البليدة", "البويرة", "تيزي وزو"] },
-                    { title: "مشرف رئيسي للتربية", wilayas: ["البليدة", "البويرة", "تيزي وزو", "المدية", "تيبازة"] },
-                    { title: "مشرف عام للتربية", wilayas: ["البليدة", "البويرة", "تيزي وزو", "المدية", "تيبازة"] },
-                    { title: "ملحق رئيسي بالمخابر", wilayas: ["البليدة", "تيزي وزو", "الجلفة"] }
-                ]
-            },
-            {
-                id: "tiaret",
-                name: "معهد ابن رشد",
-                wilaya: "تيارت",
-                description: "معهد التكوين لولايات الهضاب الغربية والوسط، والمعهد الوطني المحتضن لتكوين رتبة مفتش التعليم الابتدائي لكافة ولايات الوطن (إرسال رقم 442).",
-                roles: [
-                    { 
-                        title: "مفتش التعليم الابتدائي (المواد: عربية، أمازيغية، فرنسية، وإدارة المدارس الابتدائية)", 
-                        wilayas: ["جميع ولايات الوطن (المستوى الوطني - إرسال 442)"] 
-                    },
-                    { title: "مدير مدرسة ابتدائية", wilayas: ["تيارت", "تيسمسيلت", "عين الدفلى"] },
-                    { title: "مدير متوسطة", wilayas: ["تيارت", "تيسمسيلت", "عين الدفلى"] },
-                    { title: "مشرف التربية", wilayas: ["تيارت", "تيسمسيلت"] },
-                    { title: "مشرف رئيسي للتربية", wilayas: ["تيارت", "عين الدفلى", "تيسمسيلت"] },
-                    { title: "مشرف عام للتربية", wilayas: ["تيارت", "تيسمسيلت", "عين الدفلى"] }
-                ]
-            },
-            {
-                id: "algiers",
-                name: "معهد فاطمة الزهراء",
-                wilaya: "الجزائر",
-                description: "معهد العاصمة لتكوين الإدارة المدرسية وسلك الإشراف التربوي.",
-                roles: [
-                    { title: "مدير ثانوية", wilayas: ["الجزائر شرق", "الجزائر وسط", "الجزائر غرب", "بومرداس"] },
-                    { title: "مدير متوسطة", wilayas: ["الجزائر شرق", "الجزائر وسط", "الجزائر غرب", "بومرداس"] },
-                    { title: "مدير مدرسة ابتدائية", wilayas: ["الجزائر شرق", "الجزائر وسط", "الجزائر غرب", "بومرداس"] },
-                    { title: "مشرف رئيسي للتربية", wilayas: ["الجزائر شرق", "الجزائر وسط", "الجزائر غرب"] },
-                    { title: "مشرف عام للتربية", wilayas: ["الجزائر شرق", "الجزائر وسط", "الجزائر غرب", "بومرداس"] }
-                ]
-            },
-            {
-                id: "setif",
-                name: "معهد الخنساء",
-                wilaya: "سطيف",
-                description: "قطب تكويني كبير لمديري الثانويات وولايات الشرق والهضاب العليا.",
-                roles: [
-                    { title: "مدير ثانوية", wilayas: ["باتنة", "بجاية", "بسكرة", "البويرة", "جيجل", "سطيف", "المسيلة", "برج بوعريريج", "الوادي", "الطارف", "خنشلة", "أولاد جلال", "المغير"] },
-                    { title: "مدير متوسطة", wilayas: ["باتنة", "سطيف", "المسيلة", "برج بوعريريج"] },
-                    { title: "مدير مدرسة ابتدائية", wilayas: ["باتنة", "بجاية", "سطيف", "المسيلة", "برج بوعريريج"] },
-                    { title: "مشرف التربية", wilayas: ["برج بوعريريج"] },
-                    { title: "مشرف رئيسي للتربية", wilayas: ["باتنة", "بجاية", "سطيف", "برج بوعريريج"] },
-                    { title: "مشرف عام للتربية", wilayas: ["باتنة", "بجاية", "سطيف", "المسيلة", "برج بوعريريج"] }
-                ]
-            },
-            {
-                id: "saida",
-                name: "معهد أحمد مدغري",
-                wilaya: "سعيدة",
-                description: "معهد ولاية سعيدة المشرف كذلك على مراكز الإجراء في البيض والنعامة.",
-                roles: [
-                    { title: "مدير مدرسة ابتدائية", wilayas: ["سعيدة"] },
-                    { title: "مدير متوسطة", wilayas: ["سعيدة"] },
-                    { title: "مشرف عام للتربية", wilayas: ["سعيدة"] },
-                    { title: "مشرف رئيسي للتربية", wilayas: ["سعيدة"] }
-                ],
-                supervisedCenters: ["ثانوية سليماني أحمد وأبنائه (البيض)", "ثانوية صدوق الحاج (النعامة)"]
-            },
-            {
-                id: "constantine",
-                name: "معهد مريم بوعتورة",
-                wilaya: "قسنطينة",
-                description: "المعهد المحوري للتكوين المالي والمخبري وسلك الإشراف بشرق البلاد.",
-                roles: [
-                    { title: "مدير مدرسة ابتدائية", wilayas: ["عنابة", "قالمة", "قسنطينة", "الطارف", "خنشلة", "سوق أهراس"] },
-                    { title: "مدير متوسطة", wilayas: ["عنابة", "قالمة", "قسنطينة", "الطارف", "خنشلة", "سوق أهراس"] },
-                    { title: "مشرف التربية", wilayas: ["خنشلة"] },
-                    { title: "مشرف رئيسي للتربية", wilayas: ["عنابة", "قالمة", "قسنطينة", "الطارف", "خنشلة", "سوق أهراس"] },
-                    { title: "مشرف عام للتربية", wilayas: ["عنابة", "قالمة", "قسنطينة", "سوق أهراس", "خنشلة"] },
-                    { title: "نائب مقتصد مسير", wilayas: ["أم البواقي", "باتنة", "بجاية", "بسكرة", "البويرة", "تبسة", "جيجل", "سطيف", "سكيكدة", "عنابة", "قالمة", "قسنطينة", "المسيلة", "إليزي", "الطارف", "الوادي", "خنشلة", "سوق أهراس", "ميلة", "توقرت", "المغير"] },
-                    { title: "نائب مقتصد", wilayas: ["باتنة", "بسكرة", "البويرة", "قسنطينة", "المسيلة", "سوق أهراس", "المغير"] },
-                    { title: "ملحق رئيسي بالمخابر", wilayas: ["تبسة", "عنابة", "قالمة", "الطارف", "سوق أهراس", "ميلة"] }
-                ]
-            },
-            {
-                id: "mostaganem",
-                name: "معهد ابن الزهراء الغالي",
-                wilaya: "مستغانم",
-                description: "معهد ساحلي متخصص في تكوين موظفي التربية والمخابر لولايات الغرب.",
-                roles: [
-                    { title: "مدير مدرسة ابتدائية", wilayas: ["الشلف", "مستغانم"] },
-                    { title: "مدير متوسطة", wilayas: ["الشلف", "مستغانم"] },
-                    { title: "مشرف التربية", wilayas: ["الشلف"] },
-                    { title: "مشرف رئيسي للتربية", wilayas: ["الشلف", "مستغانم"] },
-                    { title: "مشرف عام للتربية", wilayas: ["الشلف", "مستغانم"] },
-                    { title: "ملحق رئيسي بالمخابر", wilayas: ["أدرار", "الشلف", "تيارت", "مستغانم", "عين الدفلى", "النعامة", "عين تيموشنت"] }
-                ]
-            },
-            {
-                id: "mascara",
-                name: "معهد معسكر",
-                wilaya: "معسكر",
-                description: "معهد معسكر الوطني لمديري الثانويات والمتوسطات والإشراف.",
-                roles: [
-                    { title: "مدير ثانوية", wilayas: ["الأغواط", "تيارت", "الجلفة", "سعيدة", "سيدي بلعباس", "معسكر", "غرداية", "غليزان", "بشار", "تيميمون"] },
-                    { title: "مدير متوسطة", wilayas: ["معسكر", "سيدي بلعباس"] },
-                    { title: "مدير مدرسة ابتدائية", wilayas: ["معسكر", "سيدي بلعباس"] },
-                    { title: "مشرف التربية", wilayas: ["معسكر"] },
-                    { title: "مشرف رئيسي للتربية", wilayas: ["سيدي بلعباس", "معسكر"] },
-                    { title: "مشرف عام للتربية", wilayas: ["معسكر", "سيدي بلعباس"] }
-                ]
-            },
-            {
-                id: "ouargla",
-                name: "معهد الفضيل الورتيلاني",
-                wilaya: "ورقلة",
-                description: "معهد واحات الجنوب الكبير لولايات ورقلة، غرداية، تمنراست وتوقرت.",
-                roles: [
-                    { title: "مدير مدرسة ابتدائية", wilayas: ["تمنراست", "ورقلة", "إليزي", "غرداية", "إن صالح", "إن قزام", "توقرت", "جانت", "المنيعة"] },
-                    { title: "مدير متوسطة", wilayas: ["تمنراست", "ورقلة", "إليزي", "غرداية", "إن صالح", "إن قزام", "توقرت", "المنيعة"] },
-                    { title: "مشرف رئيسي للتربية", wilayas: ["تمنراست", "ورقلة", "غرداية", "إن قزام", "توقرت", "جانت", "المنيعة"] },
-                    { title: "مشرف عام للتربية", wilayas: ["تمنراست", "غرداية", "المنيعة"] }
-                ]
-            },
-            {
-                id: "oran",
-                name: "معهد عبد الحميد بن أشنهو",
-                wilaya: "وهران",
-                description: "القطب الغربي للتكوين المالي والمادي ومديري المتوسطات.",
-                roles: [
-                    { title: "مدير مدرسة ابتدائية", wilayas: ["وهران"] },
-                    { title: "مدير متوسطة", wilayas: ["وهران"] },
-                    { title: "مشرف عام للتربية", wilayas: ["وهران"] },
-                    { title: "مشرف رئيسي للتربية", wilayas: ["وهران"] },
-                    { title: "نائب مقتصد مسير", wilayas: ["أدرار", "الشلف", "بشار", "تلمسان", "تيارت", "سعيدة", "سيدي بلعباس", "مستغانم", "معسكر", "وهران", "البيض", "تيسمسيلت", "عين الدفلى", "النعامة", "غليزان", "البليدة", "تيزي وزو", "الجزائر شرق", "الجزائر غرب", "بومرداس", "تيبازة", "تيميمون"] },
-                    { title: "نائب مقتصد", wilayas: ["تلمسان", "تيزي وزو", "الجزائر شرق", "الجزائر وسط", "سيدي بلعباس", "مستغانم", "البيض", "تيبازة", "النعامة"] }
-                ]
-            },
-            {
-                id: "eloued",
-                name: "معهد سيدي مستور",
-                wilaya: "الوادي",
-                description: "معهد وادي سوف المشرف أيضاً على مركز التكوين ببسكرة وأولاد جلال.",
-                roles: [
-                    { title: "مدير مدرسة ابتدائية", wilayas: ["الوادي", "المغير"] },
-                    { title: "مدير متوسطة", wilayas: ["الوادي", "المغير"] },
-                    { title: "مشرف رئيسي للتربية", wilayas: ["الوادي", "بسكرة"] },
-                    { title: "مشرف عام للتربية", wilayas: ["الوادي", "بسكرة", "أولاد جلال", "المغير"] }
-                ],
-                supervisedCenters: ["ثانوية العقيد سي الحواس سابقاً (بسكرة)"]
-            },
-            {
-                id: "mila",
-                name: "معهد عبد الحميد سعيدي",
-                wilaya: "ميلة",
-                description: "معهد ميلة لمديري الثانويات والشمال الشرقي والمشرف على مركز تبسة.",
-                roles: [
-                    { title: "مدير ثانوية", wilayas: ["أم البواقي", "تبسة", "سكيكدة", "عنابة", "قالمة", "قسنطينة", "سوق أهراس"] },
-                    { title: "مدير مدرسة ابتدائية", wilayas: ["أم البواقي", "سكيكدة", "جيجل", "ميلة"] },
-                    { title: "مدير متوسطة", wilayas: ["أم البواقي", "سكيكدة", "جيجل", "ميلة"] },
-                    { title: "مشرف رئيسي للتربية", wilayas: ["سكيكدة", "جيجل", "ميلة"] },
-                    { title: "مشرف عام للتربية", wilayas: ["أم البواقي", "سكيكدة", "جيجل", "ميلة"] }
-                ],
-                supervisedCenters: ["متوسطة بدور حسين (تبسة)"]
-            },
-            {
-                id: "aintemouchent",
-                name: "معهد الشيخ البشير الإبراهيمي",
-                wilaya: "عين تيموشنت",
-                description: "معهد ولاية عين تيموشنت لتكوين مديري الثانويات والإشراف.",
-                roles: [
-                    { title: "مدير ثانوية", wilayas: ["الشلف", "تلمسان", "مستغانم", "وهران", "البيض", "تيسمسيلت", "النعامة", "عين الدفلى", "عين تيموشنت", "بني عباس"] },
-                    { title: "مدير متوسطة", wilayas: ["تلمسان", "عين تيموشنت"] },
-                    { title: "مدير مدرسة ابتدائية", wilayas: ["تلمسان", "عين تيموشنت"] },
-                    { title: "مشرف التربية", wilayas: ["تلمسان", "عين تيموشنت"] },
-                    { title: "مشرف رئيسي للتربية", wilayas: ["عين تيموشنت"] },
-                    { title: "مشرف عام للتربية", wilayas: ["تلمسان", "عين تيموشنت"] }
-                ]
-            },
-            {
-                id: "relizane",
-                name: "معهد غليزان",
-                wilaya: "غليزان",
-                description: "معهد ولاية غليزان لتكوين الإدارة المدرسية وسلك الإشراف.",
-                roles: [
-                    { title: "مدير مدرسة ابتدائية", wilayas: ["غليزان"] },
-                    { title: "مدير متوسطة", wilayas: ["غليزان"] },
-                    { title: "مشرف رئيسي للتربية", wilayas: ["غليزان"] },
-                    { title: "مشرف عام للتربية", wilayas: ["غليزان"] }
-                ]
-            },
-            {
-                id: "harrach",
-                name: "المعهد الوطني لتكوين مستخدمي التربية وتحسين مستواهم (الحراش)",
-                wilaya: "الجزائر (الحراش)",
-                description: "المعهد الوطني العالي المختص حصرياً في التكوين المتخصص لسلك التفتيش (ثانوي، متوسط، وتوجيه مدرسي وإداري ومالي) لكافة ولايات الوطن.",
-                roles: [
-                    { title: "مفتش التعليم الثانوي (المواد وإدارة الثانويات والتسيير المالي)", wilayas: ["جميع ولايات الوطن"] },
-                    { title: "مفتش التعليم المتوسط (المواد وإدارة المتوسطات والتسيير المالي)", wilayas: ["جميع ولايات الوطن"] },
-                    { title: "مفتش التوجيه والإرشاد المدرسي والمهني", wilayas: ["جميع ولايات الوطن"] }
-                ]
-            }
-        ];
-
-        // Specific External Centres (Document Page 8)
-        const SPECIAL_CENTERS = {
-            "البيض": {
-                centerName: "ثانوية سليماني أحمد وأبنائه بولاية البيض",
-                supervisingInstitute: "أحمد مدغري بولاية سعيدة",
-                roles: ["مدير متوسطة", "مدير مدرسة ابتدائية", "مشرف عام للتربية", "مشرف رئيسي للتربية", "مشرف التربية"],
-                reason: "نظراً للأشغال التي مست الإقامة بمعهد سعيدة وطاقة استيعابها تم اعتماد هذه الثانوية كمركز إجراء استثنائي."
-            },
-            "النعامة": {
-                centerName: "ثانوية صدوق الحاج بولاية النعامة",
-                supervisingInstitute: "أحمد مدغري بولاية سعيدة",
-                roles: ["مدير متوسطة", "مدير مدرسة ابتدائية", "مشرف عام للتربية", "مشرف رئيسي للتربية", "مشرف التربية"],
-                reason: "أشغال الإقامة وطاقة استيعاب معهد سعيدة استوجبت فتح ثانوية صدوق الحاج كمركز إجراء تكوين."
-            },
-            "بسكرة": {
-                centerName: "ثانوية العقيد سي الحواس سابقاً بولاية بسكرة",
-                supervisingInstitute: "سيدي مستور بولاية الوادي",
-                roles: ["مدير متوسطة", "مدير مدرسة ابتدائية", "مشرف عام للتربية", "مشرف رئيسي للتربية"],
-                reason: "أشغال الإقامة بمعهد سيدي مستور بالوادي استوجبت احتضان بسكرة للتكوين محلياً."
-            },
-            "أولاد جلال": {
-                centerName: "ثانوية العقيد سي الحواس سابقاً بولاية بسكرة (مشترك مع بسكرة)",
-                supervisingInstitute: "سيدي مستور بولاية الوادي",
-                roles: ["مدير متوسطة", "مدير مدرسة ابتدائية", "مشرف عام للتربية", "مشرف رئيسي للتربية"],
-                reason: "يجرى التكوين بمركز ثانوية العقيد سي الحواس ببسكرة تحت إشراف معهد الوادي."
-            },
-            "تبسة": {
-                centerName: "متوسطة بدور حسين بولاية تبسة",
-                supervisingInstitute: "عبد الحميد سعيدي بولاية ميلة",
-                roles: ["مدير متوسطة", "مدير مدرسة ابتدائية", "مشرف عام للتربية", "مشرف رئيسي للتربية"],
-                reason: "أشغال الإقامة بمعهد ميلة فرضت استغلال متوسطة بدور حسين كمركز إجراء مؤهل."
-            }
-        };
-
-        // --- POPULATE WILAYA SELECTOR ---
-        function initWilayaSelect() {
-            const select = document.getElementById('wilaya-select');
-            ALL_WILAYAS.forEach((w, idx) => {
-                const opt = document.createElement('option');
-                opt.value = w;
-                opt.textContent = `${idx + 1}. ولاية ${w}`;
-                select.appendChild(opt);
-            });
-        }
-
-        // --- SEARCH BY WILAYA ENGINE ---
-        function renderWilayaResults(targetWilaya = null) {
-            const wilaya = targetWilaya || document.getElementById('wilaya-select').value;
-            if (!wilaya) return;
-
-            document.getElementById('wilaya-placeholder').classList.add('hidden');
-            const resultsBox = document.getElementById('wilaya-results');
-            resultsBox.classList.remove('hidden');
-
-            document.getElementById('selected-wilaya-name').textContent = wilaya;
-
-            // Handle special center info
-            const specialBadge = document.getElementById('special-center-badge');
-            const noteBox = document.getElementById('wilaya-note-box');
-            const noteContent = document.getElementById('wilaya-note-content');
-
-            // Normalized check for Wilaya matching
-            let isSpecial = false;
-            let specialInfo = null;
-
-            for (let key in SPECIAL_CENTERS) {
-                if (wilaya.includes(key) || key.includes(wilaya)) {
-                    isSpecial = true;
-                    specialInfo = SPECIAL_CENTERS[key];
-                    break;
-                }
-            }
-
-            if (isSpecial) {
-                specialBadge.classList.remove('hidden');
-                noteBox.classList.remove('hidden');
-                noteContent.innerHTML = `
-                    <div class="font-bold text-amber-900 mb-0.5">تنبيه لمركز إجراء استثنائي (الصفحة 8 من الوثيقة الوزارية):</div>
-                    <p class="text-xs text-amber-800 mb-1"><strong>مركز الإجراء المؤهل:</strong> ${specialInfo.centerName}</p>
-                    <p class="text-xs text-amber-800 mb-1"><strong>المعهد المعني بالإشراف والمتابعة:</strong> ${specialInfo.supervisingInstitute}</p>
-                    <p class="text-[11px] text-amber-700"><strong>الرتب المعنية بالمركز:</strong> ${specialInfo.roles.join('، ')}.</p>
-                    <p class="text-[11px] text-amber-600 mt-1 italic">${specialInfo.reason}</p>
-                `;
-            } else {
-                specialBadge.classList.add('hidden');
-                noteBox.classList.add('hidden');
-            }
-
-            // Find all institutes hosting this wilaya
-            const matchedCards = [];
-
-            // Helper to match wilaya name in list
-            const matchName = (target, query) => {
-                if (target.includes("جميع ولايات الوطن")) return true;
-                if (query.includes("الجزائر")) {
-                    return target.includes("جزائر") || target.includes("الجزائر");
-                }
-                const cleanQuery = query.replace("ولاية ", "").trim();
-                return target.includes(cleanQuery) || cleanQuery.includes(target);
-            };
-
-            INSTITUTES_DATA.forEach(inst => {
-                const assignedRoles = [];
-
-                inst.roles.forEach(r => {
-                    const found = r.wilayas.some(w => matchName(w, wilaya) || w.includes("جميع ولايات الوطن"));
-                    if (found) {
-                        assignedRoles.push({
-                            title: r.title,
-                            isNationalPrimaryInspector: (inst.id === 'tiaret' && r.title.includes('مفتش التعليم الابتدائي'))
-                        });
-                    }
-                });
-
-                if (assignedRoles.length > 0) {
-                    matchedCards.push({
-                        institute: inst,
-                        roles: assignedRoles
-                    });
-                }
-            });
-
-            // Render Cards
-            const grid = document.getElementById('wilaya-cards-grid');
-            grid.innerHTML = '';
-
-            if (matchedCards.length === 0) {
-                grid.innerHTML = `
-                    <div class="col-span-full bg-slate-50 p-8 rounded-xl text-center text-slate-500">
-                        لم يتم العثور على تخصيص مباشر، يرجى مراجعة معهد الحراش لرتب التفتيش، أو المعاهد المركزية بالولاية المنتدبة.
-                    </div>
-                `;
-                return;
-            }
-
-            matchedCards.forEach(item => {
-                const inst = item.institute;
-                const isSupervisedCenterHost = (isSpecial && specialInfo && (inst.wilaya.includes(specialInfo.supervisingInstitute.split(' ')[0]) || specialInfo.supervisingInstitute.includes(inst.name)));
-
-                const card = document.createElement('div');
-                card.className = `bg-white rounded-2xl border ${inst.id === 'tiaret' ? 'border-blue-300 ring-1 ring-blue-200' : 'border-slate-200/90'} shadow-sm hover:shadow-md transition p-5 flex flex-col justify-between`;
-                
-                card.innerHTML = `
-                    <div>
-                        <div class="flex items-start justify-between gap-2 border-b border-slate-100 pb-3 mb-3">
-                            <div>
-                                <div class="flex items-center gap-1.5 mb-1">
-                                    <span class="inline-block px-2.5 py-0.5 rounded text-[11px] font-bold ${inst.id === 'harrach' ? 'bg-purple-100 text-purple-800' : (inst.id === 'tiaret' ? 'bg-blue-100 text-blue-800' : 'bg-emerald-100 text-emerald-800')}">
-                                        ${inst.wilaya}
-                                    </span>
-                                    ${inst.id === 'tiaret' ? '<span class="px-2 py-0.5 bg-amber-100 text-amber-800 text-[10px] font-bold rounded">مقر مفتش ابتدائي الوطني</span>' : ''}
-                                </div>
-                                <h4 class="font-bold text-slate-800 text-base hover:text-emerald-700 transition">${inst.name}</h4>
-                            </div>
-                            <div class="w-9 h-9 rounded-xl bg-slate-100 flex items-center justify-center text-slate-500 shrink-0">
-                                <i class="fa-solid fa-school text-emerald-600"></i>
-                            </div>
-                        </div>
-
-                        <div class="mb-4">
-                            <div class="text-xs font-semibold text-slate-500 mb-2 flex items-center gap-1.5">
-                                <i class="fa-solid fa-list-check text-emerald-600"></i>
-                                الرتب التي يُكوّنها المعهد لولاية <span class="text-emerald-700 font-bold">${wilaya}</span>:
-                            </div>
-                            <ul class="space-y-1.5">
-                                ${item.roles.map(r => `
-                                    <li class="flex items-start gap-2 text-xs font-medium text-slate-700 bg-slate-50 px-2.5 py-1.5 rounded-lg border ${r.isNationalPrimaryInspector ? 'border-blue-200 bg-blue-50/50' : 'border-slate-100'}">
-                                        <i class="fa-solid fa-check ${r.isNationalPrimaryInspector ? 'text-blue-600' : 'text-emerald-500'} text-[10px] mt-1"></i>
-                                        <div>
-                                            <span>${r.title}</span>
-                                            ${r.isNationalPrimaryInspector ? '<span class="block text-[10px] text-blue-700 font-bold mt-0.5">طبقاً للإرسال الوزاري رقم 442</span>' : ''}
-                                        </div>
-                                    </li>
-                                `).join('')}
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="pt-3 border-t border-slate-100 mt-2 flex items-center justify-between text-xs text-slate-500">
-                        <span class="flex items-center gap-1">
-                            <i class="fa-solid fa-circle-info text-amber-500"></i> 
-                            ${inst.id === 'harrach' || inst.id === 'tiaret' ? 'تكوين وطني معتمد' : 'تكوين جهوي معتمد'}
-                        </span>
-                        <button onclick="showInstituteModal('${inst.id}')" class="text-emerald-600 font-bold hover:underline">
-                            تفاصيل المعهد &larr;
-                        </button>
-                    </div>
-                `;
-                grid.appendChild(card);
-            });
-        }
-
-        function resetWilayaSearch() {
-            document.getElementById('wilaya-select').value = "";
-            document.getElementById('wilaya-results').classList.add('hidden');
-            document.getElementById('wilaya-placeholder').classList.remove('hidden');
-        }
-
-        function selectQuickWilaya(name) {
-            document.getElementById('wilaya-select').value = name;
-            renderWilayaResults(name);
-        }
-
-        // --- SEARCH BY RANK ENGINE ---
-        function renderRankResults() {
-            const role = document.getElementById('rank-select').value;
-            if (!role) return;
-
-            document.getElementById('rank-placeholder').classList.add('hidden');
-            const container = document.getElementById('rank-cards');
-            container.classList.remove('hidden');
-            container.innerHTML = '';
-
-            const matched = [];
-
-            INSTITUTES_DATA.forEach(inst => {
-                inst.roles.forEach(r => {
-                    if (r.title.includes(role) || role.includes(r.title) || (role.includes("مفتش التعليم الابتدائي") && inst.id === "tiaret") || (role.includes("مفتش") && !role.includes("ابتدائي") && inst.id === "harrach")) {
-                        matched.push({
-                            institute: inst,
-                            roleTitle: r.title,
-                            wilayas: r.wilayas
-                        });
-                    }
-                });
-            });
-
-            if (matched.length === 0) {
-                container.innerHTML = `<div class="col-span-full p-6 text-center text-slate-500 bg-white rounded-xl">لا توجد معطيات مطابقة لهذه الرتبة.</div>`;
-                return;
-            }
-
-            matched.forEach(item => {
-                const card = document.createElement('div');
-                card.className = "bg-white p-5 rounded-2xl border border-slate-200 shadow-sm hover:shadow transition";
-                card.innerHTML = `
-                    <div class="flex items-start justify-between border-b border-slate-100 pb-3 mb-3">
-                        <div>
-                            <span class="bg-emerald-100 text-emerald-800 text-[11px] font-bold px-2 py-0.5 rounded">
-                                ${item.institute.wilaya}
-                            </span>
-                            <h4 class="text-base font-bold text-slate-800 mt-1">${item.institute.name}</h4>
-                            <div class="text-xs text-blue-700 font-medium mt-0.5">${item.roleTitle}</div>
-                        </div>
-                        <i class="fa-solid fa-landmark text-slate-400"></i>
-                    </div>
-
-                    <div class="text-xs text-slate-600 mb-2 font-semibold">
-                        الولايات التابعة للمعهد في هذه الرتبة:
-                    </div>
-                    <div class="flex flex-wrap gap-1.5 max-h-48 overflow-y-auto p-1">
-                        ${item.wilayas.map(w => `
-                            <span class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md text-xs border border-slate-200/60 font-medium">
-                                ${w}
-                            </span>
-                        `).join('')}
-                    </div>
-                `;
-                container.appendChild(card);
-            });
-        }
-
-        // --- INSTITUTES DIRECTORY ---
-        function renderInstitutesDirectory(filtered = null) {
-            const grid = document.getElementById('institutes-grid');
-            grid.innerHTML = '';
-            const data = filtered || INSTITUTES_DATA;
-
-            data.forEach(inst => {
-                const totalRoles = inst.roles.length;
-                const card = document.createElement('div');
-                card.className = "bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:border-emerald-500 transition flex flex-col justify-between";
-                
-                card.innerHTML = `
-                    <div>
-                        <div class="flex items-start justify-between mb-3">
-                            <span class="px-2.5 py-1 bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold rounded-lg">
-                                ولاية ${inst.wilaya}
-                            </span>
-                            <span class="text-xs bg-slate-100 text-slate-600 px-2 py-0.5 rounded font-mono">
-                                ${totalRoles} رتب معنية
-                            </span>
-                        </div>
-                        <h3 class="text-base font-bold text-slate-900 mb-1">${inst.name}</h3>
-                        <p class="text-xs text-slate-500 mb-4 line-clamp-2">${inst.description}</p>
-
-                        <div class="space-y-1 mb-4">
-                            <div class="text-[11px] font-bold text-slate-400 uppercase tracking-wider">أبرز الرتب المكوّنة:</div>
-                            <div class="flex flex-wrap gap-1">
-                                ${inst.roles.slice(0, 3).map(r => `
-                                    <span class="bg-slate-100 text-slate-700 text-[11px] px-2 py-0.5 rounded">
-                                        ${r.title}
-                                    </span>
-                                `).join('')}
-                                ${inst.roles.length > 3 ? `<span class="text-[11px] text-slate-400 px-1">+${inst.roles.length - 3} أخرى</span>` : ''}
-                            </div>
-                        </div>
-                    </div>
-
-                    ${inst.supervisedCenters ? `
-                        <div class="bg-amber-50 border border-amber-200/70 p-2.5 rounded-xl mb-3 text-[11px] text-amber-800">
-                            <strong>يشرف على مراكز استثنائية:</strong><br>
-                            ${inst.supervisedCenters.join('، ')}
-                        </div>
-                    ` : ''}
-
-                    <button onclick="showInstituteModal('${inst.id}')" class="w-full bg-slate-50 hover:bg-emerald-50 text-slate-700 hover:text-emerald-700 font-bold py-2 px-3 rounded-xl text-xs transition border border-slate-200 flex items-center justify-center gap-1.5">
-                        <i class="fa-solid fa-eye"></i> عرض كامل الرتب والتوزيع
-                    </button>
-                `;
-                grid.appendChild(card);
-            });
-        }
-
-        function filterInstitutes() {
-            const query = document.getElementById('institute-filter').value.toLowerCase().trim();
-            if (!query) {
-                renderInstitutesDirectory();
-                return;
-            }
-            const filtered = INSTITUTES_DATA.filter(i => 
-                i.name.toLowerCase().includes(query) || 
-                i.wilaya.toLowerCase().includes(query) ||
-                i.description.toLowerCase().includes(query)
-            );
-            renderInstitutesDirectory(filtered);
-        }
-
-        // --- MODAL POPUP FOR INSTITUTE DETAILS ---
-        function showInstituteModal(instId) {
-            const inst = INSTITUTES_DATA.find(i => i.id === instId);
-            if (!inst) return;
-
-            // Simple custom modal inject
-            const modalEl = document.createElement('div');
-            modalEl.id = "custom-institute-modal";
-            modalEl.className = "fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 animate-fade-in";
-            
-            modalEl.innerHTML = `
-                <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-hidden shadow-2xl flex flex-col">
-                    <div class="bg-gradient-to-r from-emerald-800 to-teal-800 text-white p-5 flex items-center justify-between">
-                        <div>
-                            <span class="text-xs text-emerald-200">المعهد الوطني لتكوين موظفي قطاع التربية</span>
-                            <h3 class="text-lg font-bold">${inst.name} (${inst.wilaya})</h3>
-                        </div>
-                        <button onclick="closeInstituteModal()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition">
-                            <i class="fa-solid fa-xmark"></i>
-                        </button>
-                    </div>
-
-                    <div class="p-6 overflow-y-auto space-y-4">
-                        <p class="text-xs text-slate-600">${inst.description}</p>
-                        
-                        <h4 class="font-bold text-slate-800 text-sm border-b pb-2 flex items-center gap-2">
-                            <i class="fa-solid fa-list-ol text-emerald-600"></i> تفاصيل الرتب والولايات التابعة لهذا المعهد:
-                        </h4>
-
-                        <div class="space-y-3">
-                            ${inst.roles.map((r, i) => `
-                                <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200">
-                                    <div class="font-bold text-emerald-900 text-sm mb-1">${i + 1}. رتبة: ${r.title}</div>
-                                    <div class="text-xs text-slate-500 mb-1.5">الولايات المخصصة:</div>
-                                    <div class="flex flex-wrap gap-1">
-                                        ${r.wilayas.map(w => `<span class="bg-white text-slate-700 border border-slate-200 px-2 py-0.5 rounded text-xs font-medium">${w}</span>`).join('')}
-                                    </div>
-                                </div>
-                            `).join('')}
-                        </div>
-
-                        ${inst.supervisedCenters ? `
-                            <div class="bg-amber-50 border border-amber-200 p-4 rounded-xl text-xs text-amber-900">
-                                <strong>مؤسسات مؤهلة تحت إشراف المعهد كمركز إجراء:</strong>
-                                <ul class="list-disc list-inside mt-1 space-y-0.5">
-                                    ${inst.supervisedCenters.map(c => `<li>${c}</li>`).join('')}
-                                </ul>
-                            </div>
-                        ` : ''}
-                    </div>
-
-                    <div class="p-4 bg-slate-50 border-t border-slate-200 text-right">
-                        <button onclick="closeInstituteModal()" class="bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold px-5 py-2.5 rounded-xl transition">
-                            إغلاق النافذة
-                        </button>
-                    </div>
-                </div>
-            `;
-
-            document.body.appendChild(modalEl);
-        }
-
-        function closeInstituteModal() {
-            const m = document.getElementById('custom-institute-modal');
-            if (m) m.remove();
-        }
-
-        // --- TAB SWITCHER LOGIC ---
-        function switchTab(tabId) {
-            // Hide all tabs
-            document.querySelectorAll('.tab-pane').forEach(el => el.classList.add('hidden'));
-            document.querySelectorAll('.nav-tab').forEach(btn => {
-                btn.classList.remove('bg-emerald-600', 'text-white', 'shadow');
-                btn.classList.add('text-emerald-100', 'hover:bg-emerald-800/60');
-            });
-
-            // Show selected tab
-            const targetPane = document.getElementById(`tab-${tabId}`);
-            if (targetPane) targetPane.classList.remove('hidden');
-
-            const activeBtn = document.getElementById(`tab-btn-${tabId}`);
-            if (activeBtn) {
-                activeBtn.classList.remove('text-emerald-100', 'hover:bg-emerald-800/60');
-                activeBtn.classList.add('bg-emerald-600', 'text-white', 'shadow');
-            }
-        }
-
-        // --- INITIALIZATION ---
-        window.onload = function () {
-            initWilayaSelect();
-            renderInstitutesDirectory();
-        };
-    </script>
-</body>
-</html>
+<body>
+<header>
+<div class="eyebrow">الجمهورية الجزائرية الديمقراطية الشعبية • وزارة التربية الوطنية</div>
+<h1>الدليل التفاعلي الموحد لتنظيم التكوين</h1>
+<p>السنة التكوينية 2026–2027 — دليل عملي يجمع المراسلتين 543 و541 و540 والمنشور 539، مع عرض الفئات والرتب والرزنامات والحجوم الساعية ومسؤوليات مديريات التربية والمعاهد والمؤسسات المستقبلة والمتربصين.</p>
+</header>
+<main class="wrap">
+<div class="notice"><b>طريقة الاستعمال:</b> اختر إحدى الوثائق الأربع أدناه، ثم انتقل بين أقسامها لعرض الفئات والرتب والرزنامة والحجم الساعي والمسؤوليات والتقييم والإجراءات. وتوجد تبويبات فرعية للمسؤوليات والإجراءات الإدارية والتقييم والخريطة التكوينية. الملف يعمل محلياً دون اتصال بالإنترنت.</div>
+
+<nav class="topTabs">
+<button class="active" data-letter="l543">المراسلة الأولى — رقم 543 <small>10 ديسمبر 2026 • التكوين المتخصص لبعض الرتب المنتمية للأسلاك الخاصة بالتربية الوطنية</small></button>
+<button data-letter="l541">المراسلة الثانية — رقم 541 <small>10 ديسمبر 2026 • التكوين المتخصص للالتحاق برتب موظفي التعليم</small></button>
+<button data-letter="l540">المراسلة الثالثة — رقم 540 <small>10 ديسمبر 2026 • التكوين البيداغوجي التحضيري أثناء التربص التجريبي</small></button>
+<button data-letter="l539">المنشور الرابع — رقم 539 <small>10 ديسمبر 2026 • تنظيم وتأطير ومتابعة التربص التطبيقي</small></button>
+</nav>
+
+<section id="l543" class="letter active">
+<div class="notice"><b>المرجع:</b> المراسلة رقم 543 المؤرخة في 10/12/2026 وملاحقها، بما فيها رزنامة التكوين والخريطة التكوينية.</div>
+<div class="selector">
+<label for="rank543">اختر الرتبة</label>
+<select id="rank543">
+<option value="supervisor">مشرف التربية</option><option value="educator">مربي متخصص في الدعم التربوي</option><option value="advisor">مستشار محلل للتوجيه والإرشاد المدرسي والمهني</option><option value="deputy">نائب مقتصد</option><option value="steward">مقتصد</option>
+</select>
+<div class="quick" id="metrics543"></div>
+<div class="buttons"><button class="print" onclick="window.print()">طباعة / حفظ PDF</button></div>
+</div>
+<div class="innerTabs" data-group="543">
+<button class="active" data-pane="schedule543">الرزنامة والمحطات</button><button data-pane="duties543">مسؤوليات الجهات</button><button data-pane="assessment543">التقييم ونهاية التكوين</button><button data-pane="admin543">الإجراءات الإدارية</button><button data-pane="map543">المعاهد والولايات</button>
+</div>
+<div id="schedule543" class="pane active"><div class="section"><h2>البرنامج الزمني للرتبة المختارة</h2><div id="timeline543" class="timeline"></div></div><div class="section"><h2>طبيعة التكوين والحجم الساعي</h2><div id="program543"></div></div></div>
+<div id="duties543" class="pane"><div class="section"><h2>توزيع المسؤوليات</h2><div id="dutiesBody543" class="cols"></div></div><div class="section"><h2>قائمة تحقق تنفيذية</h2><div id="check543" class="checklist"></div></div></div>
+<div id="assessment543" class="pane"><div class="section"><h2>التقييم واحتساب النتائج</h2><p>تعتمد المراقبة البيداغوجية المستمرة، وعلامة التربص التطبيقي، والمذكرة أو تقرير نهاية التكوين، والامتحانات النهائية.</p><table><thead><tr><th>عنصر التقييم</th><th>المعامل</th></tr></thead><tbody><tr><td>المراقبة البيداغوجية المستمرة</td><td>1</td></tr><tr><td>التربص التطبيقي</td><td>1</td></tr><tr><td>المذكرة أو تقرير نهاية التكوين</td><td>1</td></tr><tr><td>الامتحان النهائي</td><td>3</td></tr><tr><th>المجموع</th><th>6</th></tr></tbody></table><div class="success"><b>شرط النجاح:</b> معدل عام يساوي أو يفوق 10/20.</div><div id="paper543"></div></div></div>
+<div id="admin543" class="pane"><div class="section"><h2>الإجراءات الإدارية والتنظيمية</h2><ol>
+<li>ضبط القوائم الاسمية النهائية بالاستناد إلى محاضر النتائج النهائية للمسابقة والتحقق من مطابقتها.</li>
+<li>إعلام المعنيين بتاريخ بداية التكوين باستدعاء فردي أو وسيلة مناسبة قبل 10 أيام عمل على الأقل، مع ذكر الرتبة ومؤسسة التكوين وتاريخ الالتحاق والترتيبات التنظيمية.</li>
+<li>إرسال القوائم النهائية إلى مؤسسة التكوين ورقياً ورقمياً، مع بيان وضعية المتعاقدين وإخطار المؤسسة بكل تغيير.</li>
+<li>اختيار مراكز الإجراء المناسبة جغرافياً، وتعيين المؤسسات التربوية المستغلة كمراكز تكوين بمقررات، وإرسال نسخ منها للمؤسسة العمومية للتكوين.</li>
+<li>تعيين مسؤول إداري ومسؤول بيداغوجي بكل مركز إجراء، ومتابعة الحضور والمواظبة والصعوبات.</li>
+<li>التنسيق مع المعاهد بشأن المؤطرين، والترخيص بممارسة النشاط الثانوي عند الاقتضاء.</li>
+<li>متابعة تقدم الحجم الساعي والحضور والتربصات والمذكرات والنتائج والشهادات.</li>
+<li>تنسيق المداولات مع السلطات المعنية والوظيفة العمومية، وتوفير الوثائق ومكان وتاريخ الاجتماع.</li>
+<li>استلام كشوف النقاط والشهادات وتسليمها وأرشفة الوثائق واستكمال إجراءات التعيين أو التسوية.</li>
+</ol></div><div class="section"><h2>قواعد عامة</h2><ul><li>التكوين متخصص، متواصل وإقامي، ويشمل دروساً نظرية وتطبيقية وملتقيات وتربصاً تطبيقياً.</li><li>تتولى مؤسسات التكوين تفصيل محتويات البرامج وربط المعارف النظرية بالممارسات المهنية الميدانية.</li><li>تظل المؤسسة العمومية للتكوين مسؤولة عن التنظيم البيداغوجي وتنفيذ البرامج وتقييم المتكونين، حتى عند إجراء التكوين في مراكز تابعة لها.</li><li>التوظيف بصفة متعاقد لا يعفي من متابعة جميع مراحل التكوين والنجاح فيه، ولا يمنح بذاته حق التعيين بصفة متربص قبل استيفاء الشرط.</li></ul></div></div>
+<div id="map543" class="pane"><div class="section"><h2>الخريطة التكوينية الوطنية</h2><p class="small">توزيع المعاهد والولايات كما ورد في الملحق الوطني. ابحث باسم المعهد أو الولاية.</p><input type="search" id="searchMap543" placeholder="ابحث باسم المعهد أو الولاية"><div id="mapBody543"></div></div></div>
+</section>
+
+<section id="l541" class="letter">
+<div class="notice"><b>المرجع:</b> المراسلة رقم 541 المؤرخة في 10/12/2026، وملاحق البرامج والرزنامة والخريطة التكوينية الوطنية. تخص هذه المراسلة أساتذة التعليم الناجحين في مسابقة التوظيف بعنوان سنة 2025.</div>
+<div class="selector">
+<label for="rank541">اختر الرتبة</label>
+<select id="rank541"><option value="primary">أستاذ التعليم الابتدائي — قسم أول</option><option value="middle">أستاذ التعليم المتوسط — قسم أول</option><option value="secondary">أستاذ التعليم الثانوي — قسم أول</option></select>
+<div class="quick" id="metrics541"></div><div class="buttons"><button class="print" onclick="window.print()">طباعة / حفظ PDF</button></div>
+</div>
+<div class="innerTabs" data-group="541">
+<button class="active" data-pane="schedule541">الرزنامة والمحطات</button><button data-pane="duties541">مسؤوليات الجهات</button><button data-pane="assessment541">التقييم ونهاية التكوين</button><button data-pane="admin541">الإجراءات الإدارية</button><button data-pane="map541">المعاهد والولايات</button>
+</div>
+<div id="schedule541" class="pane active"><div class="section"><h2>البرنامج الزمني للأساتذة</h2><div id="timeline541" class="timeline"></div></div><div class="section"><h2>الحجم الساعي والوحدات التكوينية</h2><div id="program541"></div></div></div>
+<div id="duties541" class="pane"><div class="section"><h2>توزيع المسؤوليات</h2><div id="dutiesBody541" class="cols"></div></div><div class="section"><h2>قائمة تحقق تنفيذية</h2><div id="check541" class="checklist"></div></div></div>
+<div id="assessment541" class="pane"><div class="section"><h2>التقييم ونهاية التكوين</h2><ul><li>متابعة تنفيذ الوحدات التكوينية وفق الأحجام الساعية والمعاملات المحددة في الملحق.</li><li>المراقبة البيداغوجية المستمرة والتربص التطبيقي ومذكرات نهاية التكوين والامتحانات النهائية.</li><li>مراجعة العلامات والمعاملات واحتساب المعدلات العامة والتحقق من صحتها في كشوف النقاط.</li><li>دراسة الوضعيات الخاصة والإشكالات المسجلة قبل عرض النتائج على لجنة نهاية التكوين.</li></ul><div class="alert">المراسلة تفصل في الصفحات والملحقات عناصر التقييم وإجراءات المداولات والشهادات. يجب اعتماد النسخة الأصلية عند احتساب المعدل النهائي أو اتخاذ قرار فردي.</div></div></div>
+<div id="admin541" class="pane"><div class="section"><h2>مسار التنفيذ الإداري والبيداغوجي</h2><ol>
+<li><b>تحديد الفئات:</b> الأساتذة الناجحون في مسابقة التوظيف بعنوان سنة 2025، المُلزمون بمتابعة التكوين المتخصص للالتحاق برتبهم.</li>
+<li><b>ضبط القوائم:</b> تتولى مديريات التربية ضبط القوائم الاسمية حسب الرتبة والتخصص والولاية، والتحقق من مطابقتها لمحاضر النتائج.</li>
+<li><b>الاستدعاء والإعلام:</b> تبليغ المعنيين بتاريخ ومكان انطلاق التكوين، وإحالة القوائم والبيانات الضرورية إلى المعاهد الوطنية للتكوين.</li>
+<li><b>مؤسسة التكوين:</b> تتولى المعاهد الوطنية تنظيم التكوين وتفصيل محتويات البرامج، وضبط استعمال الزمن والتأطير والتقييم، مع استغلال مؤسسات التربية والتعليم العمومية التي تعينها مديريات التربية كمراكز إجراء.</li>
+<li><b>اختيار مراكز الإجراء:</b> اختيار المؤسسات التربوية التي تتوفر فيها الظروف الملائمة، مع مراعاة التوزيع الجغرافي وتسهيل تنقل المتكونين، بما في ذلك الولايات المستحدثة.</li>
+<li><b>تعيين المسؤولين:</b> تعيين مسؤول إداري ومسؤول بيداغوجي بكل مركز إجراء، وضمان متابعة الحضور والمواظبة والإنجاز.</li>
+<li><b>التربص التطبيقي:</b> تنظيم التربص وفق المدة والحجم الساعي المحددين في المراسلة، وتأطيره ومتابعة تقاريره ومذكرات نهاية التكوين.</li>
+<li><b>الامتحانات والمداولات:</b> استكمال علامات المراقبة المستمرة والتربص والمذكرات والامتحانات النهائية، ومراجعة المعدلات والمعاملات قبل لجنة نهاية التكوين.</li>
+<li><b>النتائج والشهادات:</b> إعداد محاضر المداولات وكشوف النقاط وشهادات التكوين، وتسجيل الشهادات وإرسال النسخ إلى مديريات التربية لتسليمها للمعنيين.</li>
+<li><b>التعيين:</b> استكمال إجراءات تعيين الناجحين بصفة متربصين وفق التنظيم المعمول به، وتسوية الوضعيات الإدارية ذات الصلة.</li>
+</ol></div><div class="section"><h2>متابعة مديريات التربية</h2><ul><li>تعداد المعنيين بالتكوين والملتحقين فعلياً حسب الرتبة والتخصص والفئة.</li><li>وضعيات الراسبين والمتخلفين وكيفيات التكفل بهم.</li><li>مدى تقدم تنفيذ البرامج والأحجام الساعية المقررة.</li><li>وضعيات الحضور والغياب والانقطاع عن متابعة التكوين.</li><li>مدى تقدم إنجاز التربصات التطبيقية وإعداد مذكرات نهاية التكوين.</li><li>الصعوبات والإشكالات المسجلة والتدابير المتخذة لمعالجتها.</li><li>نتائج المداولات ومآل الوضعيات التكوينية للمعنيين.</li><li>مدى استكمال إعداد وتسليم كشوف النقاط وشهادات التكوين.</li></ul></div></div>
+<div id="map541" class="pane"><div class="section"><h2>الخريطة التكوينية الوطنية</h2><p class="small">توزيع الولايات حسب المعاهد الوطنية للتكوين كما يظهر في ملحق المراسلة رقم 541. ابحث باسم المعهد أو الولاية.</p><input type="search" id="searchMap541" placeholder="ابحث باسم المعهد أو الولاية"><div id="mapBody541"></div></div></div>
+</section>
+
+
+<section id="l540" class="letter">
+<div class="notice"><b>المرجع:</b> المراسلة رقم 540 المؤرخة في 10/12/2026، بعنوان تنظيم التكوين البيداغوجي التحضيري أثناء فترة التربص التجريبي لموظفي التعليم، السنة التكوينية 2026–2027. أُدرجت التفاصيل كما وردت في متن المراسلة وملحق الرزنامة.</div>
+<div class="quick"><div class="metric"><small>الفئات الأساسية</small><strong>أساتذة التعليم</strong></div><div class="metric"><small>مدة التكوين التحضيري</small><strong>7 أشهر</strong></div><div class="metric"><small>الحجم الساعي للفئة الجديدة</small><strong>200 ساعة</strong></div><div class="metric"><small>الامتحانات النهائية</small><strong>مايو 2027</strong></div></div>
+<div class="innerTabs" data-group="540"><button class="active" data-pane="scope540">الفئات والمرجع</button><button data-pane="calendar540">الرزنامة والحجم الساعي</button><button data-pane="respons540">المؤسسات والمسؤوليات</button><button data-pane="eval540">التقرير والتقييم</button><button data-pane="admin540">المتابعة والمداولات</button></div>
+<div id="scope540" class="pane active"><div class="section"><h2>الفئات والرتب المعنية</h2><p>تخص المراسلة تنظيم التكوين البيداغوجي التحضيري خلال فترة التربص التجريبي لموظفي التعليم بعنوان السنة التكوينية 2026–2027، وتتناول فئات مرتبطة بالتوظيف بعنوان سنة 2025، إلى جانب التكفل بالراسبين والمتخلفين عن دورات سابقة.</p><h3>الناجحون في مسابقة التوظيف بعنوان سنة 2025</h3><ul><li>أستاذ التعليم الابتدائي قسم أول (حاملو شهادة الماستر) وفق تسمية الفئة في المراسلة.</li><li>أستاذ التعليم المتوسط قسم أول (حاملو شهادة الماستر).</li><li>أستاذ التعليم الثانوي قسم أول (حاملو شهادة الماجستير).</li></ul><div class="alert">تُعتمد تسمية الرتب والمؤهلات كما تظهر في المراسلة الأصلية. كما تذكر المراسلة فئات الأساتذة الراسبين والمتخلفين عن الدورات المنظمة سنتي 2022 و2025، وفق وضعياتهم الفردية.</div><h3>التكفل بالراسبين والمتخلفين</h3><ul><li>أساتذة التعليم الابتدائي (حاملو شهادة الليسانس).</li><li>أساتذة التعليم المتوسط (حاملو شهادة الليسانس).</li><li>أساتذة التعليم الثانوي (حاملو شهادة الماستر أو شهادة مهندس دولة).</li></ul><p>تُضبط قوائم مستقلة للراسبين والمتخلفين، مع التمييز بين الملتحقين بالتكوين لأول مرة وبين من سبق لهم متابعة دورات تكوينية، ومراعاة وضعياتهم الإدارية والتنظيمية.</p></div><div class="section"><h2>السند التنظيمي المذكور</h2><ul><li>المرسوم التنفيذي رقم 25-54 المؤرخ في 21 جانفي 2025، المتضمن القانون الأساسي الخاص بالموظفين المنتمين للأسلاك الخاصة بالتربية الوطنية.</li><li>القرار المؤرخ في 30 ديسمبر 2025 المحدد لكيفيات تنظيم التكوين البيداغوجي التحضيري أثناء فترة التربص التجريبي لموظفي التعليم ومدته ومحتوى برامجه.</li><li>القرار المؤرخ في 24 أوت 2015 المحدد لكيفيات تنظيم التكوين البيداغوجي التحضيري أثناء فترة التربص التجريبي لموظفي التعليم ومدته ومحتوى برامجه.</li></ul></div></div>
+<div id="calendar540" class="pane"><div class="section"><h2>رزنامة التكوين البيداغوجي التحضيري</h2><div class="timeline"><div class="event"><div class="date">19–31 ديسمبر 2026</div><div>عطلة الشتاء — أيام السبت فقط.</div></div><div class="event"><div class="date">2 جانفي – 6 مارس 2027</div><div>استمرار التكوين — أيام السبت فقط.</div></div><div class="event"><div class="date">20 مارس – 1 أفريل 2027</div><div>عطلة الربيع — أيام السبت فقط.</div></div><div class="event"><div class="date">10–24 أفريل 2027</div><div>استكمال التكوين — أيام السبت فقط.</div></div><div class="event"><div class="date">8 و15 و22 ماي 2027</div><div>امتحانات نهاية التكوين وإعداد التقرير النهائي.</div></div></div><div class="success"><b>الحجم الساعي:</b> 200 ساعة للفئة الجديدة المحددة في الرزنامة، موزعة على سبعة أشهر. مدة الحصة اليومية خمس ساعات من 08:00 إلى 13:00، وخلال العطل المدرسية ستة أيام أسبوعياً.</div><div class="alert">تذكر المراسلة أيضاً التكفل بفئات الراسبين والمتخلفين عن دورات 2022 و2025، وتورد حجماً ساعياً إجمالياً قدره 190 ساعة لهذه الوضعيات وفق الأحكام المشار إليها. يجب اعتماد الرزنامة الخاصة بكل فئة ووضعية كما تضبطها مؤسسة التكوين، وعدم نقل رزنامة الفئة الجديدة إليها تلقائياً.</div></div><div class="section"><h2>المحتوى البيداغوجي</h2><p>تنفذ البرامج وفق الوحدات والأحجام الساعية والمعاملات المحددة في البرامج المعتمدة، مع الربط بين الممارسات المهنية والبيداغوجية الفعلية ومهام التدريس.</p><ul><li>تعليمية مواد التخصص وطرائق التدريس.</li><li>تسيير القسم والمعالجة البيداغوجية والتقويم.</li><li>المناهج والوسائل التعليمية وتكنولوجيات الإعلام والاتصال في التعليم.</li><li>توظيف المعارف النظرية في الممارسة المهنية اليومية.</li></ul><p class="small">لا تعرض هذه الصفحة توزيعاً رقمياً لساعات الوحدات عندما لا يكون الجدول التفصيلي واضحاً في النسخة المقروءة؛ يرجع في ذلك إلى البرنامج الملحق المعتمد لدى المعهد.</p></div></div>
+<div id="respons540" class="pane"><div class="section"><h2>مؤسسات إجراء التكوين</h2><p>يجري التكوين البيداغوجي التحضيري على مستوى المعاهد الوطنية لتكوين موظفي قطاع التربية الوطنية، ويمكن استغلال مؤسسات التربية والتعليم العمومية التي تعينها مديريات التربية، وفق الخريطة التكوينية الوطنية المرفقة.</p><div class="cols"><div class="role"><h3>مديريات التربية</h3><ul><li>ضبط القوائم الاسمية المستقلة للمعنيين بالتكوين والتحقق من الوضعيات الإدارية.</li><li>اختيار المؤسسات التربوية المناسبة كمراكز لإجراء التكوين، مع مراعاة التوزيع الجغرافي وتسهيل تنقل المتكونين.</li><li>تعيين مسؤول إداري ومسؤول بيداغوجي في كل مركز إجراء.</li><li>توفير القاعات والوسائل والتجهيزات والظروف التنظيمية اللازمة.</li><li>التنسيق مع المعهد الوطني للتكوين بشأن الرزنامة والتأطير والصعوبات.</li></ul></div><div class="role"><h3>المعاهد الوطنية للتكوين</h3><ul><li>تنظيم البرامج التكوينية وضمان تنفيذ محتوياتها وفق الأحجام الساعية والمعاملات.</li><li>توزيع الأفواج حسب الرتب والتخصصات والمؤهلات.</li><li>توفير المؤطرين ذوي الكفاءة والخبرة والوسائل البيداغوجية.</li><li>متابعة الحضور والتقييمات الدورية والامتحانات النهائية والمداولات.</li><li>تأطير التقارير النهائية وضبط كشوف النقاط والشهادات.</li></ul></div></div></div><div class="section"><h2>التنسيق مع المعاهد ودعم التأطير</h2><ul><li>التنسيق الدائم مع مسؤولي المعاهد الوطنية للتكوين في كل ما يتعلق بتوفير الأساتذة المؤهلين قانوناً.</li><li>تسهيل التواصل وضبط ظروف مشاركة المؤطرين بما لا يخل بالسير العادي لمؤسساتهم الأصلية.</li><li>تكييف الترتيبات التنظيمية المحلية دون المساس بالأحجام الساعية أو محتويات البرامج الوطنية المقررة.</li></ul></div></div>
+<div id="eval540" class="pane"><div class="section"><h2>تقرير نهاية التكوين</h2><ul><li>يختار موضوع التقرير في مرحلة مبكرة من الدورة بالتنسيق مع المؤطر.</li><li>يرتبط الموضوع بالمحتويات التكوينية المقررة، ويمكن أن يتناول مسألة مهنية أو بيداغوجية مرتبطة بالممارسة الفعلية لمهام التدريس.</li><li>يتضمن التقرير تحديد الموضوع وإشكاليته، عرض المعارف والمفاهيم ذات الصلة، تحليل وضعيات الممارسة، إبراز استثمار المكتسبات، استخلاص النتائج والمقترحات، وذكر المراجع والمصادر.</li><li>يُعد التقرير بصفة فردية مع احترام الأمانة العلمية وأخلاقيات المهنة وسرية المعطيات.</li></ul><h3>تقييم التقرير</h3><p>يُقيّم تقرير نهاية التكوين بعلامة من 20 وبمعامل واحد (1)، وفق مدى ارتباط الموضوع ببرنامج التكوين، وسلامة المنهجية، والقدرة على التحليل واستثمار المكتسبات، والقيمة المهنية للمقترحات، وجودة العرض والتحرير.</p></div><div class="section"><h2>تقييم التكوين واحتساب النتائج</h2><table><thead><tr><th>عنصر التقييم</th><th>المعامل</th></tr></thead><tbody><tr><td>معدل المراقبة البيداغوجية المستمرة</td><td>2</td></tr><tr><td>علامة الامتحان النهائي</td><td>3</td></tr><tr><td>علامة تقرير نهاية التكوين</td><td>1</td></tr><tr><th>مجموع المعاملات</th><th>6</th></tr></tbody></table><div class="success"><b>شرط النجاح:</b> الحصول على معدل عام يساوي أو يفوق 10/20.</div><p>تشمل المراقبة المستمرة تقييمات دورية في الجوانب النظرية والأعمال التطبيقية، إلى جانب الامتحان النهائي واختبارات كتابية ذات صلة ببرامج التكوين.</p></div></div>
+<div id="admin540" class="pane"><div class="section"><h2>المداولات وضبط النتائج</h2><ul><li>ضبط القوائم النهائية للمتكونين حسب الولاية والرتبة والتخصص والدورة التكوينية.</li><li>التحقق من صحة المعلومات الشخصية والإدارية ومطابقتها للوثائق الرسمية.</li><li>استكمال جمع علامات المراقبة المستمرة والامتحانات النهائية وتقارير نهاية التكوين.</li><li>مراجعة العلامات والمعاملات وكيفيات احتساب المعدلات العامة والتحقق من صحتها.</li><li>دراسة وضعيات الراسبين والمتخلفين عن الدورات السابقة كلٌّ على حدة.</li></ul><h3>لجنة نهاية التكوين</h3><p>تنعقد المداولات النهائية بعد اختتام التكوين بالتنسيق بين الأطراف المعنية. وتضم، وفق ما ورد في المراسلة، مدير التربية أو ممثله، ومدير المؤسسة العمومية للتكوين أو ممثله، وممثلين عن المكونين التابعين للمؤسسة العمومية للتكوين.</p><h3>الشهادات</h3><p>تتولى المعاهد الوطنية للتكوين إعداد شهادات التكوين في نسختين أصليتين، وإرسالها عبر مديريات التربية وفق الإجراءات المحددة، مع تسجيلها وحفظ نسخها وأرشفة الوثائق المرتبطة بها.</p></div></div>
+</section>
+
+<section id="l539" class="letter">
+<div class="notice"><b>المرجع:</b> المنشور رقم 539 المؤرخ في 10/12/2026، بعنوان كيفيات تنظيم التربص التطبيقي وتأطيره ومتابعته وتقييمه في إطار تكوين بعض الرتب المنتمية للأسلاك الخاصة بالتربية الوطنية.</div>
+<div class="quick"><div class="metric"><small>الموضوع</small><strong>التربص التطبيقي</strong></div><div class="metric"><small>تربص الأساتذة</small><strong>شهران</strong></div><div class="metric"><small>الحجم لفئة الأساتذة</small><strong>145 ساعة</strong></div><div class="metric"><small>تقييم التربص</small><strong>من 20</strong></div></div>
+<div class="innerTabs" data-group="539"><button class="active" data-pane="scope539">الأهداف والفئات</button><button data-pane="duration539">المدد والأنشطة</button><button data-pane="prep539">التحضير والتأطير</button><button data-pane="roles539">المسؤوليات</button><button data-pane="eval539">التقرير والتقييم</button><button data-pane="docs539">الوثائق والمتابعة</button></div>
+<div id="scope539" class="pane active"><div class="section"><h2>أهداف التربص التطبيقي</h2><ul><li>توظيف المعارف النظرية المكتسبة خلال فترة التكوين.</li><li>اكتساب المهارات والكفاءات المهنية اللازمة لممارسة المهام المرتبطة بالرتبة المراد الالتحاق بها أو الترقية إليها.</li><li>التعرف على مختلف الوضعيات المهنية وكيفيات التعامل معها.</li><li>التحكم في الأدوات والوسائل والآليات المستعملة في ممارسة المهام.</li><li>تنمية روح المبادرة وتحمل المسؤولية والقدرة على العمل الجماعي.</li><li>ترسيخ قواعد أخلاقيات المهنة وآدابها.</li></ul></div><div class="section"><h2>الرتب والفئات التي يتناولها المنشور</h2><ul><li>أساتذة التعليم في المراحل التعليمية الثلاث.</li><li>مشرف التربية ومشرف رئيسي للتربية ومشرف عام للتربية.</li><li>مربي متخصص في الدعم التربوي.</li><li>مستشار محلل للتوجيه والإرشاد المدرسي والمهني.</li><li>نائب مقتصد ونائب مقتصد مسير ومقتصد.</li><li>معاون تقني للمخابر وملحق رئيسي بالمخابر.</li><li>رتب الإدارة والتفتيش والترقية إلى بعض الرتب القيادية والتفتيشية.</li></ul><p class="small">تختلف مدة التربص ومكانه وطبيعة الأنشطة حسب الرتبة ونمط التكوين والقرار الوزاري المشترك المنظم لها.</p></div></div>
+<div id="duration539" class="pane"><div class="section"><h2>مدد التربص حسب الفئة</h2><table><thead><tr><th>الفئة / الرتبة</th><th>المدة</th><th>الحجم الساعي / الإطار</th></tr></thead><tbody><tr><td>أساتذة التعليم في المراحل التعليمية الثلاث، قسم أول</td><td>شهران</td><td>145 ساعة</td></tr><tr><td>مشرف التربية، مربي متخصص في الدعم التربوي، مستشار محلل للتوجيه والإرشاد، نائب مقتصد ومقتصد</td><td>شهر واحد</td><td>وفق البرنامج التطبيقي المحدد للرتبة</td></tr><tr><td>التكوين المتخصص للترقية إلى رتب الإدارة والتفتيش وبعض رتب التسيير</td><td>شهران</td><td>وفق البرنامج والأنشطة المحددة في القرار والملحق</td></tr><tr><td>التكوين قبل الترقية إلى بعض الرتب</td><td>شهر واحد</td><td>وفق أحكام القرار المشترك المعني</td></tr></tbody></table><div class="alert">لا يجوز تعميم 145 ساعة على جميع الرتب؛ هذا الحجم منصوص عليه في فقرة تربص الأساتذة في المراحل التعليمية الثلاث. أما باقي الرتب فتحدد مدتها ومحتوياتها بحسب النص التنظيمي والبرنامج الخاص بها.</div></div><div class="section"><h2>مجالات الأنشطة التطبيقية</h2><h3>أساتذة التعليم</h3><ul><li>طرائق التدريس.</li><li>الوسائل التعليمية.</li><li>الإعلام الآلي وتكنولوجيات الإعلام والاتصال في التعلم.</li><li>التقويم.</li><li>حضور الحصص والمشاركة في إعداد الدروس وتحضيرها وتنشيط حصص تعليمية تحت إشراف الأساتذة المؤطرين.</li></ul><h3>مشرف التربية ومشرف رئيسي للتربية ومشرف عام للتربية</h3><ul><li>تنظيم الحياة المدرسية ومتابعة تمدرس التلاميذ ومواظبتهم وانضباطهم.</li><li>متابعة النشاطات التربوية والإدارية والمشاركة في الأعمال التربوية.</li></ul><h3>مربي متخصص في الدعم التربوي</h3><ul><li>المرافقة التربوية للتلاميذ والمشاركة في أنشطة الدعم والتكفل التربوي.</li><li>التعامل مع الوضعيات المدرسية ذات الصلة بمهام الرتبة.</li></ul><h3>مستشار محلل للتوجيه والإرشاد المدرسي والمهني</h3><ul><li>المشاركة في عمليات الإعلام والتوجيه والإرشاد.</li><li>إعداد الدراسات وتحليل النتائج المدرسية تحت إشراف الموظفين المختصين.</li></ul><h3>نائب مقتصد ومقتصد</h3><ul><li>التعرف على جوانب التسيير المالي والمادي والمحاسبي.</li><li>المشاركة في الأعمال المرتبطة بالوثائق والسجلات ذات الصلة تحت إشراف المؤهلين قانوناً.</li></ul><h3>معاون تقني للمخابر وملحق رئيسي بالمخابر</h3><ul><li>تحضير الأعمال التطبيقية وصيانة الوسائل والتجهيزات المخبرية في حدود الاختصاص.</li><li>تطبيق قواعد الوقاية والأمن والسلامة.</li></ul></div></div>
+<div id="prep539" class="pane"><div class="section"><h2>التحضير للتربص التطبيقي</h2><p>تتولى المؤسسات العمومية للتكوين، بالتنسيق مع مديريات التربية المعنية، التحضير للتربص من خلال:</p><ul><li>ضبط قوائم المعنيين بالتربص بحسب الرتب والتخصصات.</li><li>تحديد الفترات المخصصة لإجرائه وفق رزنامة التكوين الوطنية التي تعدها الوزارة.</li><li>تحديد أهداف الأنشطة التطبيقية الواجب إنجازها.</li><li>اقتراح المؤسسات التربوية المستقبلة بحسب طبيعة الرتبة والتخصص.</li><li>إعداد وثائق المتابعة والتقييم الضرورية.</li><li>إعلام المعنيين والمؤطرين بالترتيبات المتخذة قبل انطلاق التربص.</li></ul><h3>اختيار المؤسسات المستقبلة</h3><p>يراعى عند توزيع المتربصين طبيعة مهام الرتبة، والتقارب الجغرافي، وقدرات الاستقبال والتأطير، وخصوصية المؤسسات التربوية، بما يضمن تحقيق أهداف التكوين دون الإخلال بالسير الحسن للمرفق العمومي.</p></div><div class="section"><h2>تأطير ومتابعة المتربصين</h2><ul><li>يتولى التأطير أساتذة المؤسسة العمومية للتكوين، وموظفون مؤهلون من مؤسسات التربية والتعليم والإدارات العمومية، بحسب طبيعة الأنشطة والتخصص.</li><li>يُختار المؤطرون بالنظر إلى الخبرة والكفاءة المهنية والقدرة على المرافقة والتوجيه والتقييم.</li><li>يُعرّف المتربص بأهداف التربص والأنشطة المقررة، وتتم مرافقته وتوجيهه أثناء الإنجاز.</li><li>تُتابع درجة التقدم في اكتساب الكفاءات المهنية، وتُسجل الصعوبات والنقائص وتقدم التوجيهات اللازمة لمعالجتها.</li><li>يمكن تخصيص يوم أو يومين في الأسبوع للتربص التطبيقي تحت التأطير المباشر لموظفي التفتيش المختصين أو مديري المؤسسات التربوية المؤهلين، حسب الفئة والبرنامج.</li></ul></div></div>
+<div id="roles539" class="pane"><div class="section"><h2>توزيع المسؤوليات</h2><div class="cols"><div class="role"><h3>مديريات التربية</h3><ul><li>تعيين المؤسسات المستقبلة بالتنسيق مع مؤسسة التكوين.</li><li>ضبط قوائم الموظفين المؤهلين حسب الرتب والتخصصات.</li><li>توزيع المتربصين على المؤسسات المستقبلة وفق الأحكام التنظيمية.</li><li>توفير الظروف الملائمة للتربص ومعالجة الصعوبات الميدانية.</li><li>متابعة السير العملي وتقييم مدى تحقيق الأهداف.</li></ul></div><div class="role"><h3>مؤسسات التكوين العمومية</h3><ul><li>تفصيل محتوى الأنشطة التطبيقية وفق البرامج المقررة.</li><li>تزويد المؤطرين بالوثائق والتوجيهات اللازمة.</li><li>متابعة تنفيذ التربص مع مديريات التربية.</li><li>استغلال وثائق المتابعة وتقارير نهاية التربص.</li><li>ضبط علامات التربص وإدراجها ضمن نتائج التقييم النهائي للتكوين.</li></ul></div><div class="role"><h3>مديرو المؤسسات المستقبلة</h3><ul><li>استقبال المعنيين وتسهيل اندماجهم في المحيط المهني.</li><li>تمكينهم من الوسائل والوثائق اللازمة في حدود الصلاحيات.</li><li>ضمان الظروف الملائمة لممارسة الأنشطة التطبيقية.</li><li>متابعة المواظبة وإعلام الجهات المختصة بالصعوبات المسجلة.</li><li>التعاون مع المؤطرين ومؤسسات التكوين لتحقيق أهداف التربص.</li></ul></div><div class="role"><h3>المؤطرون</h3><ul><li>تعريف المتكونين بأهداف التربص والأنشطة المقررة.</li><li>مرافقتهم وتوجيههم أثناء إنجاز الأنشطة التطبيقية.</li><li>متابعة مدى تقدمهم في اكتساب الكفاءات المهنية.</li><li>تقديم التوجيهات اللازمة لتدارك النقائص.</li><li>المساعدة في إعداد تقرير نهاية التربص وتقييم الأداء وفق الشبكة المعتمدة.</li></ul></div></div></div><div class="section"><h2>التزامات المتربص</h2><ul><li>المواظبة واحترام رزنامة التربص التطبيقي.</li><li>التقيد بالتوجيهات المقدمة من المؤطرين.</li><li>إنجاز الأنشطة التطبيقية المقررة.</li><li>احترام النظام الداخلي للمؤسسة المستقبلة وأخلاقيات المهنة.</li><li>المحافظة على سرية المعلومات والوثائق التي يطلع عليها.</li><li>إعداد تقرير نهاية التربص وتسليمه في الآجال المحددة.</li></ul></div></div>
+<div id="eval539" class="pane"><div class="section"><h2>تقرير نهاية التربص التطبيقي</h2><p>يعد كل متكون معني بالتربص التطبيقي عند نهايته تقريراً فردياً يتضمن:</p><ul><li>تقديم المؤسسة أو المؤسسات التي أُجري بها التربص.</li><li>عرض الأنشطة التطبيقية المنجزة.</li><li>بيان المعارف والمهارات والكفاءات المكتسبة.</li><li>تحليل الوضعيات المهنية التي تمت معالجتها أو ملاحظتها.</li><li>عرض الصعوبات المسجلة والمقترحات ذات الصلة عند الاقتضاء.</li></ul><p>يُميّز بين تقرير نهاية التربص التطبيقي ومذكرة أو تقرير نهاية التكوين بحسب الرتبة ونمط التكوين والقرارات التنظيمية المرجعية.</p></div><div class="section"><h2>تقييم التربص</h2><p>يتم تقييم التربص بالاستناد إلى مدى تحقيق أهدافه واكتساب الكفاءات المهنية المستهدفة، مع مراعاة طبيعة المهام وخصوصيات كل سلك ورتبة.</p><ul><li>المواظبة والانضباط.</li><li>مدى التحكم في المعارف وتوظيفها ميدانياً.</li><li>الكفاءة في إنجاز الأنشطة التطبيقية.</li><li>القدرة على تحليل الوضعيات المهنية ومعالجتها.</li><li>نوعية تقرير نهاية التربص.</li></ul><div class="success"><b>علامة التربص:</b> تضبط من 20 نقطة، وتدرج ضمن عناصر التقييم النهائي للتكوين وفق المعاملات والأحكام التنظيمية المعمول بها.</div><div class="alert">المنشور يوضح أن علامة التربص لا تُعامل كعنصر مستقل عن بقية عناصر التقييم؛ ويجب الرجوع إلى القرار الوزاري المشترك المنظم للرتبة لمعرفة معاملها وشروط النجاح الدقيقة.</div></div></div>
+<div id="docs539" class="pane"><div class="section"><h2>وثائق تنظيم ومتابعة التربص</h2><ul><li>جدول توزيع المعنيين بالتربص التطبيقي وتحديد المؤسسات المستقبلة والمؤطرين.</li><li>بطاقة فردية لمتابعة التربص التطبيقي وتقييمه.</li><li>الإطار النموذجي لإعداد تقرير نهاية التربص التطبيقي.</li><li>رزنامة التربص والأنشطة التطبيقية المحددة لكل رتبة.</li><li>تقارير المؤطرين ومحاضر المتابعة والصعوبات المسجلة.</li></ul><h3>متابعة التنفيذ</h3><ul><li>التأكد من تعداد الموظفين المعنيين والملتحقين فعلياً.</li><li>متابعة وضعيات الراسبين والمتخلفين عن التكوين السابق وكيفيات التكفل بهم.</li><li>تقييم مدى تقدم تنفيذ البرامج والأحجام الساعية المقررة.</li><li>تسجيل الصعوبات والإشكالات والتدابير المتخذة لمعالجتها.</li><li>متابعة نتائج التقييم وإعداد التقارير وكشوف النقاط.</li></ul></div><div class="section"><h2>مبدأ أساسي</h2><p>تتولى مديريات التربية والمؤسسات العمومية للتكوين التنسيق المستمر فيما بينها، مع مراعاة خصوصية كل نمط من أنماط التكوين وطبيعة المهام المرتبطة بكل رتبة، واتخاذ التدابير العملية اللازمة دون الإخلال بالأحكام التشريعية والتنظيمية السارية.</p></div></div>
+</section>
+
+<div class="notice"><b>تنبيه توثيقي:</b> لا تُدمج بيانات المراسلتين في رزنامة واحدة؛ فلكل مراسلة فئات ورتب وبرامج ومدد وأحجام ساعية مستقلة. عند وجود اختلاف أو نقص في بيان تاريخ محدد، يُرجع إلى الملحق الأصلي والجهة المختصة ولا يُستنتج تاريخ غير منصوص عليه.</div>
+<div class="footer">نسخة تفاعلية موحدة • المراسلات 543 و541 و540 والمنشور 539 المؤرخة في 10 ديسمبر 2026 • السنة التكوينية 2026–2027</div>
+</main>
+
+<script>
+const ranks543={
+supervisor:{name:"مشرف التربية",duration:"9 أشهر",theory:"8 أشهر",hours:"400 ساعة",practical:"شهر واحد",start:"19 ديسمبر 2026",events:[["19–31 ديسمبر 2026","عطلة الشتاء — تكوين نظري"],["2 جانفي – 6 مارس 2027","أيام السبت والثلاثاء — تكوين نظري"],["20 مارس – 1 أفريل 2027","عطلة الربيع — تكوين نظري"],["3 أفريل – 29 ماي 2027","أيام السبت والثلاثاء — تكوين نظري"],["3 – 27 جويلية 2027","تكوين يومي"],["شهر واحد","تربص تطبيقي — يضبط مكانه وتأطيره ومتابعته بالتنسيق مع مديرية التربية والمعهد"],["28 و29 و31 جويلية 2027","امتحانات نهاية التكوين"]],note:"4 ساعات يومياً من 13:30 إلى 17:30. خلال العطل المدرسية: 6 أيام أسبوعياً. خلال جويلية: 5 ساعات يومياً من 08:00 إلى 13:00.",paper:"تقرير نهاية التكوين مرتبط بمهام مشرف التربية، مع اختيار الموضوع والتأطير وفق الترتيبات البيداغوجية للمعهد."},
+educator:{name:"مربي متخصص في الدعم التربوي",duration:"9 أشهر",theory:"8 أشهر",hours:"400 ساعة",practical:"شهر واحد",start:"19 ديسمبر 2026",events:[["19–31 ديسمبر 2026","عطلة الشتاء — تكوين نظري"],["2 جانفي – 6 مارس 2027","أيام السبت والثلاثاء — تكوين نظري"],["20 مارس – 1 أفريل 2027","عطلة الربيع — تكوين نظري"],["3 أفريل – 29 ماي 2027","أيام السبت والثلاثاء — تكوين نظري"],["3 – 27 جويلية 2027","تكوين يومي"],["شهر واحد","تربص تطبيقي — يضبط مكانه وتأطيره ومتابعته بالتنسيق مع مديرية التربية والمعهد"],["28 و29 و31 جويلية 2027","امتحانات نهاية التكوين"]],note:"4 ساعات يومياً من 13:30 إلى 17:30. خلال العطل المدرسية: 6 أيام أسبوعياً. خلال جويلية: 5 ساعات يومياً من 08:00 إلى 13:00.",paper:"تقرير نهاية التكوين مرتبط بمهام المربي المتخصص في الدعم التربوي، وفق توجيهات المعهد والمؤطر."},
+advisor:{name:"مستشار محلل للتوجيه والإرشاد المدرسي والمهني",duration:"9 أشهر",theory:"8 أشهر",hours:"400 ساعة",practical:"شهر واحد حسب المادة 12",start:"19 ديسمبر 2026",events:[["19–31 ديسمبر 2026","عطلة الشتاء — تكوين نظري"],["2 جانفي – 6 مارس 2027","أيام السبت والثلاثاء — تكوين نظري"],["20 مارس – 1 أفريل 2027","عطلة الربيع — تكوين نظري"],["3 أفريل – 29 ماي 2027","أيام السبت والثلاثاء — تكوين نظري"],["3 – 27 جويلية 2027","تكوين يومي"],["3 جانفي – 22 فيفري 2027","الفترة التطبيقية المثبتة في ملحق الرزنامة (الأحد إلى الخميس)"],["28 و29 و31 جويلية 2027","امتحانات نهاية التكوين ومذكرة نهاية التكوين"]],note:"4 ساعات يومياً من 13:30 إلى 17:30. خلال العطل المدرسية: 6 أيام أسبوعياً. خلال جويلية: 5 ساعات يومياً من 08:00 إلى 13:00.",paper:"مذكرة نهاية التكوين في مجال التوجيه والإرشاد المدرسي والمهني.",caution:"تنبيه: المادة 12 تحدد التربص التطبيقي بشهر واحد لجميع الرتب، بينما يورد ملحق الرزنامة لهذه الرتبة الفترة من 3 جانفي إلى 22 فيفري 2027. أُثبتت الفترتان كما وردتا، ويلزم طلب توضيح رسمي قبل التطبيق."},
+deputy:{name:"نائب مقتصد",duration:"سنة واحدة",theory:"11 شهراً",hours:"724 ساعة",practical:"شهر واحد",start:"19 ديسمبر 2026",events:[["19 ديسمبر 2026 – 21 جانفي 2027","الفترة الأولى من التكوين النظري"],["30 جانفي – 4 مارس 2027","الفترة الثانية من التكوين النظري"],["13 مارس – 15 أفريل 2027","الفترة الثالثة من التكوين النظري"],["24 أفريل – 13 ماي 2027","الفترة الرابعة من التكوين النظري"],["22 ماي – 3 جوان 2027","الفترة الخامسة من التكوين النظري"],["3 – 27 جويلية 2027","الفترة السادسة من التكوين النظري"],["24 – 28 جانفي 2027","تربص تطبيقي"],["7 – 11 مارس 2027","تربص تطبيقي"],["18 – 22 أفريل 2027","تربص تطبيقي"],["13 – 17 جوان 2027","تربص تطبيقي"],["28 و29 و31 جويلية 2027","امتحانات نهاية التكوين"]],note:"5 ساعات يومياً وفق الملاحظات الواردة في ملحق الرزنامة. يُراجع استعمال الزمن التفصيلي لدى المعهد.",paper:"تقرير نهاية التكوين في مجال التسيير المالي والمادي للمؤسسات التربوية."},
+steward:{name:"مقتصد",duration:"سنة واحدة",theory:"11 شهراً",hours:"724 ساعة",practical:"شهر واحد",start:"19 ديسمبر 2026",events:[["19 ديسمبر 2026 – 21 جانفي 2027","الفترة الأولى من التكوين النظري"],["30 جانفي – 4 مارس 2027","الفترة الثانية من التكوين النظري"],["13 مارس – 15 أفريل 2027","الفترة الثالثة من التكوين النظري"],["24 أفريل – 13 ماي 2027","الفترة الرابعة من التكوين النظري"],["22 ماي – 3 جوان 2027","الفترة الخامسة من التكوين النظري"],["3 – 27 جويلية 2027","الفترة السادسة من التكوين النظري"],["24 – 28 جانفي 2027","تربص تطبيقي"],["7 – 11 مارس 2027","تربص تطبيقي"],["18 – 22 أفريل 2027","تربص تطبيقي"],["13 – 17 جوان 2027","تربص تطبيقي"],["28 و29 و31 جويلية 2027","امتحانات نهاية التكوين"]],note:"5 ساعات يومياً وفق الملاحظات الواردة في ملحق الرزنامة. يُراجع استعمال الزمن التفصيلي لدى المعهد.",paper:"مذكرة نهاية التكوين في مجال التسيير المالي والمادي للمؤسسات التربوية."}
+};
+const teacherEvents=[["19–31 ديسمبر 2026","عطلة الشتاء — أيام السبت فقط"],["2 جانفي – 6 مارس 2027","أيام السبت فقط"],["20 مارس – 1 أفريل 2027","عطلة الربيع — أيام السبت فقط"],["10 أفريل – 22 ماي 2027","أيام السبت فقط"],["3 – 15 جويلية 2027","كل الأيام حسب الرزنامة"],["17 و18 و19 جويلية 2027","امتحانات نهاية التكوين ومناقشة مذكرات نهاية التكوين"]];
+const ranks541={
+primary:{name:"أستاذ التعليم الابتدائي — قسم أول (حاملو شهادة الليسانس)",start:"19 ديسمبر 2026",duration:"9 أشهر وفق الإطار التنظيمي للتكوين",theory:"7 أشهر",theoryHours:"255 ساعة",practice:"شهران",practiceHours:"145 ساعة",total:"400 ساعة",events:teacherEvents},
+middle:{name:"أستاذ التعليم المتوسط — قسم أول (حاملو شهادة الليسانس)",start:"19 ديسمبر 2026",duration:"9 أشهر وفق الإطار التنظيمي للتكوين",theory:"7 أشهر",theoryHours:"255 ساعة",practice:"شهران",practiceHours:"145 ساعة",total:"400 ساعة",events:teacherEvents},
+secondary:{name:"أستاذ التعليم الثانوي — قسم أول (حاملو شهادة الماستر)",start:"19 ديسمبر 2026",duration:"9 أشهر وفق الإطار التنظيمي للتكوين",theory:"7 أشهر",theoryHours:"255 ساعة",practice:"شهران",practiceHours:"145 ساعة",total:"400 ساعة",events:teacherEvents}
+};
+const duties={
+director:["ضبط القوائم الاسمية النهائية ومطابقتها لمحاضر النتائج حسب الرتبة والتخصص والولاية.","إعلام المعنيين بتاريخ الانطلاق ومكان التكوين والاستدعاء والترتيبات التنظيمية.","إرسال القوائم الورقية والرقمية إلى المعهد وإبلاغه بالتغييرات.","اختيار المؤسسات التربوية كمراكز إجراء بمقررات وتوفير القاعات والتجهيزات والوسائل.","تعيين مسؤول إداري ومسؤول بيداغوجي بكل مركز إجراء ومتابعة الحضور والمواظبة.","التنسيق مع المعهد بشأن التأطير والتربصات والامتحانات والمداولات.","متابعة تقدم الحجم الساعي والغياب والانقطاع والتربصات والمذكرات والصعوبات.","التنسيق مع الوظيفة العمومية والجهات المعنية للمداولات وتسوية الوضعيات.","استلام كشوف النقاط والشهادات وتسليمها وأرشفة الملفات واستكمال التعيين."],
+institute:["استقبال القوائم وضبط الأفواج حسب الرتب والتخصصات والبرامج.","تعيين المسؤول الإداري والبيداغوجي وتوفير التأطير.","تفصيل محتويات البرامج والوحدات وفق الأحجام الساعية والمعاملات المحددة دون تغييرها.","إعداد استعمال الزمن ورزنامة الامتحانات والتربصات.","اختيار المؤطرين ذوي الكفاءة والخبرة المهنية والبيداغوجية.","تنظيم الدروس النظرية والتطبيقية والملتقيات والتربصات ومتابعة الإنجاز.","متابعة الحضور والمراقبة المستمرة والتقييمات والوثائق البيداغوجية.","إعداد مواضيع الامتحانات وتصحيحها وضبط العلامات والمعدلات.","تنظيم لجنة نهاية التكوين وإعداد محاضر المداولات وكشوف النقاط.","إعداد شهادات التكوين وتسجيلها وحفظ نسخة وإرسال النسخ المخصصة لمديريات التربية."],
+trainee:["الالتحاق في التاريخ والمكان المحددين واحترام استعمال الزمن.","الحضور والمواظبة والمشاركة في الدروس النظرية والتطبيقية والملتقيات.","إنجاز التكليفات والبحوث والأعمال المطلوبة خلال التكوين.","إنجاز التربص التطبيقي واحترام توجيهات المؤطرين وإعداد تقريره.","إعداد مذكرة أو تقرير نهاية التكوين وفق الموضوع والمنهجية والآجال المحددة.","اجتياز التقييمات الدورية والامتحانات النهائية.","احترام أخلاقيات المهنة والأمانة العلمية وسرية المعلومات."]
+};
+const map=[["الشيخ زاهية حسين — الأغواط","الأغواط، الجلفة، أفلو، مسعد، بوسعادة"],["مقداد بومدين — بشار","أدرار، بشار، تندوف، برج باجي مختار، بني عباس، تيميمون"],["الورود والبنفسج — البليدة","البليدة، البويرة، تيزي وزو، المدية، تيبازة، قصر البخاري"],["ابن رشد — تيارت","تيارت، تيسمسيلت، عين الدفلى، قصر الشلالة، عين وسارة"],["فاطمة الزهراء — الأبيار / الجزائر","الجزائر شرق، الجزائر غرب، الجزائر وسط، بومرداس"],["الحناش — سطيف","سطيف، باتنة، المسيلة، برج بوعريريج، بريكة، القنطرة"],["أحمد مدغري — سعيدة","سعيدة، البيض، النعامة، العريشة، الأبيض سيدي الشيخ"],["مريم بوعتورة — قسنطينة","قسنطينة، عنابة، قالمة، الطارف، خنشلة، سوق أهراس"],["ابن الزهراء العلاوي — مستغانم","الشلف، مستغانم"],["معسكر","سيدي بلعباس، معسكر"],["الفضيل الورتلاني — ورقلة","ورقلة، تمنراست، إليزي، غرداية، توقرت، الوادي، إن قزام، جانت، المنيعة"],["عبد الحميد بن باديس — وهران","وهران"],["سيدي منصور — الوادي","الوادي، بسكرة، أولاد جلال، المغير، بئر العاتر"],["عبد الحميد السعدي — ميلة","أم البواقي، تبسة، جيجل، سكيكدة، ميلة"],["البشير الإبراهيمي — عين تموشنت","تلمسان، عين تموشنت"],["غليزان","غليزان"]];
+function render543(){let r=ranks543[document.getElementById('rank543').value];document.getElementById('metrics543').innerHTML=[["المدة الإجمالية",r.duration],["التكوين النظري",r.theory],["الحجم الساعي النظري",r.hours],["التربص التطبيقي",r.practical]].map(x=>`<div class="metric"><small>${x[0]}</small><strong>${x[1]}</strong></div>`).join("");document.getElementById('timeline543').innerHTML=r.events.map(e=>`<div class="event"><div class="date">${e[0]}</div><div>${e[1]}<div><span class="tag">${e[1].includes("امتحانات")?"تقييم نهائي":e[1].includes("تربص")?"تطبيق ميداني":"تكوين"}</span></div></div></div>`).join("")+(r.caution?`<div class="alert">${r.caution}</div>`:"");document.getElementById('program543').innerHTML=`<p><b>نمط التكوين:</b> متخصص، متواصل وإقامي، يتضمن دروساً نظرية وتطبيقية وملتقيات وتربصاً تطبيقياً.</p><p><b>تاريخ الانطلاق:</b> ${r.start} • <b>الحجم الساعي النظري:</b> ${r.hours} • <b>المدة:</b> ${r.duration}.</p><p>${r.note}</p><p><b>العمل النهائي:</b> ${r.paper}</p><p class="small">تفصيل الوحدات ومحتويات المقاييس يضبط وفق البرامج والملاحق الرسمية. لا يُفترض توزيع ساعات غير وارد في النص.</p>`;renderDuties("543");document.getElementById('paper543').innerHTML=`<h3>المذكرة / تقرير نهاية التكوين</h3><p>${r.paper}</p><ul><li>يحدد الموضوع بالتنسيق مع المؤطر وفي مرحلة مبكرة.</li><li>يرتبط الموضوع بمهام الرتبة والبرنامج التكويني ووضعيات الممارسة المهنية.</li><li>يودع في الآجال المحددة ويخضع للتقييم وفق شبكة المعهد.</li></ul>`;}
+function render541(){let r=ranks541[document.getElementById('rank541').value];document.getElementById('metrics541').innerHTML=[["المدة النظرية",r.theory],["الحجم النظري",r.theoryHours],["التربص التطبيقي",r.practice+" / "+r.practiceHours],["الحجم الإجمالي",r.total]].map(x=>`<div class="metric"><small>${x[0]}</small><strong>${x[1]}</strong></div>`).join("");document.getElementById('timeline541').innerHTML=r.events.map(e=>`<div class="event"><div class="date">${e[0]}</div><div>${e[1]}<div><span class="tag">${e[1].includes("امتحانات")?"محطة تقييم":e[1].includes("تطبيق")?"تطبيق ميداني":"تكوين نظري"}</span></div></div></div>`).join("");document.getElementById('program541').innerHTML=`<p><b>الرتبة:</b> ${r.name}</p><p><b>تاريخ الانطلاق:</b> ${r.start}.</p><p><b>مرحلة التكوين النظري:</b> ${r.theory}، بحجم ساعي قدره ${r.theoryHours}.</p><p><b>مرحلة التربص التطبيقي:</b> ${r.practice}، بحجم ساعي قدره ${r.practiceHours}.</p><p><b>الحجم الساعي الإجمالي:</b> ${r.total}.</p><table><thead><tr><th>الوحدة التكوينية</th><th>الحجم الساعي</th><th>المعامل</th></tr></thead><tbody><tr><td>علوم التربية وعلم النفس</td><td>60 ساعة</td><td>3</td></tr><tr><td>تعليمية مادة التخصص وطرق التدريس</td><td>70 ساعة</td><td>3</td></tr><tr><td>التقويم البيداغوجي</td><td>35 ساعة</td><td>2</td></tr><tr><td>المناهج التعليمية</td><td>30 ساعة</td><td>2</td></tr><tr><td>التشريع المدرسي</td><td>20 ساعة</td><td>1</td></tr><tr><td>الإعلام الآلي</td><td>30 ساعة</td><td>1</td></tr><tr><td>الشفافية والوقاية من الفساد</td><td>10 ساعات</td><td>1</td></tr><tr><th>المجموع</th><th>255 ساعة</th><th>13</th></tr></tbody></table><div class="success"><b>توقيت التكوين اليومي:</b> 5 ساعات من 08:00 إلى 13:00. أيام التكوين خلال العطل المدرسية: 6 أيام في الأسبوع.</div><div class="small">المجموع العام: 400 ساعة، موزعة إلى 255 ساعة تكوين نظري و145 ساعة تربص تطبيقي.</div>`;renderDuties("541");}
+function renderDuties(id){let dest=id==="543"?"dutiesBody543":"dutiesBody541",check=id==="543"?"check543":"check541";document.getElementById(dest).innerHTML=[["مديرية التربية",duties.director],["المعهد / مؤسسة التكوين",duties.institute],["المتربص",duties.trainee]].map((g,i)=>`<div class="role"><h3>${["🏛️","🎓","🧑‍🎓"][i]} ${g[0]}</h3><ul>${g[1].map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");document.getElementById(check).innerHTML=[...duties.director.map(x=>"مديرية التربية: "+x),...duties.institute.map(x=>"المعهد: "+x),...duties.trainee.map(x=>"المتربص: "+x)].map(x=>`<label><input type="checkbox"><span>${x}</span></label>`).join("");}
+function drawMap(id,q=""){let rows=map.filter(x=>(x[0]+" "+x[1]).includes(q));document.getElementById(id).innerHTML=`<table><thead><tr><th>المعهد الوطني للتكوين</th><th>الولايات المسندة</th></tr></thead><tbody>${rows.map(x=>`<tr><td>${x[0]}</td><td>${x[1]}</td></tr>`).join("")}</tbody></table>`;}
+document.getElementById('rank543').addEventListener('change',render543);document.getElementById('rank541').addEventListener('change',render541);
+document.querySelectorAll('.topTabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.topTabs button').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.letter').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById(b.dataset.letter).classList.add('active')}));
+document.querySelectorAll('.innerTabs button').forEach(b=>b.addEventListener('click',()=>{let g=b.closest('.innerTabs').dataset.group;document.querySelectorAll(`.innerTabs[data-group="${g}"] button`).forEach(x=>x.classList.remove('active'));let parent=b.closest('.letter');parent.querySelectorAll('.pane').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById(b.dataset.pane).classList.add('active')}));
+document.getElementById('searchMap543').addEventListener('input',e=>drawMap('mapBody543',e.target.value.trim()));document.getElementById('searchMap541').addEventListener('input',e=>drawMap('mapBody541',e.target.value.trim()));
+render543();render541();drawMap('mapBody543');drawMap('mapBody541');
+</script>
+</body></html>
